@@ -1,0 +1,2492 @@
+{
+  "about": "Диалоги Lone Fungus по персонажам. name_ru — имя в игре, ru — перевод реплики, frame — кадр/уровень для сверки. \"plaques\" — памятные таблички и заповеди, \"other\" — прочие надписи.",
+  "speakers": {
+    "Alequos, Temporal Watchman": {
+      "name_ru": "Алеквос, Страж Времени",
+      "lines": []
+    },
+    "Arcane Master": {
+      "name_ru": "Мастер Аркан",
+      "lines": [
+        {
+          "frame": 137,
+          "en": "Your return has been forewarned... The Angel of Death is now present.",
+          "ru": "О твоём возвращении знали заранее... Ангел Смерти уже здесь."
+        },
+        {
+          "frame": 137,
+          "en": "Once upon a time, my kind humbly bowed down to yours, but the tables have turned!",
+          "ru": "Когда-то мой народ смиренно склонялся перед твоим, но времена переменились!"
+        },
+        {
+          "frame": 137,
+          "en": "We, as self-governing entities, possess incredible abilities beyond what can be imagined. I have discovered the path to true power, leading towards my own divinity.",
+          "ru": "Мы, самостоятельные существа, владеем невообразимыми способностями. Я нашёл путь к истинной силе, что ведёт меня к собственной божественности."
+        },
+        {
+          "frame": 137,
+          "en": "If you believe there is any outcome other than death awaiting you on the surface, you are foolish, but it is irrelevant since you will never reach it.",
+          "ru": "Если ты думаешь, что на поверхности тебя ждёт что-то, кроме смерти, ты глупец. Впрочем, это неважно: ты туда не доберёшься."
+        }
+      ]
+    },
+    "Broken Statue": {
+      "name_ru": "Разбитая статуя",
+      "lines": [
+        {
+          "frame": 120,
+          "en": "You're finally awake! I cannot believe how long it's been since I've seen any mushroom around here...",
+          "ru": "Ты наконец проснулся! Не могу поверить, сколько времени прошло без единого гриба..."
+        },
+        {
+          "frame": 120,
+          "en": "Oh no, but I know you. My sole purpose was to welcome you here, Master Greencap.",
+          "ru": "О нет, но я тебя знаю. Моё единственное предназначение — приветствовать тебя здесь, мастер Гринкэп."
+        },
+        {
+          "frame": 120,
+          "en": "As you can see, the place appears a bit... deserted. It's unfortunate that you have to witness the world in this condition...",
+          "ru": "Как видишь, место выглядит... пустынно. Печально, что тебе доводится видеть мир в таком состоянии..."
+        },
+        {
+          "frame": 120,
+          "en": "Something occurred a long time ago, something that my creators feared greatly. However, you have the ability to correct things!",
+          "ru": "Давно случилось нечто такое, чего сильно страшились мои создатели. Но ты можешь всё исправить!"
+        },
+        {
+          "frame": 120,
+          "en": "Let's take it easy for now. Instead of worrying about that, why don't you familiarize yourself with the surroundings first?",
+          "ru": "Не будем спешить. Вместо тревог, почему бы тебе лучше сперва не осмотреться?"
+        },
+        {
+          "frame": 120,
+          "en": "I just want to ensure you understand that our objective is to offer assistance and support!",
+          "ru": "Хочу лишь, чтобы ты знал: наша цель — помощь и поддержка!"
+        },
+        {
+          "frame": 120,
+          "en": "You should investigate the remainder of these caves now... but be cautious, not everyone is friendly. Trust only the stationary statues. The statues that are freely moving may pose a potential threat.",
+          "ru": "Теперь исследуй остальные пещеры... но будь осторожен: не все дружелюбны. Доверяй лишь неподвижным статуям, а те, что свободно движутся, могут быть опасны."
+        },
+        {
+          "frame": 120,
+          "en": "It will be very clear, those who are not in your servitude will show disdain towards you or possibly even attack you.",
+          "ru": "Это будет сразу видно: кто тебе не служит, тот выкажет презрение или даже нападёт."
+        },
+        {
+          "frame": 120,
+          "en": "Know that those rooted to the ground just like myself will very likely still be in your servitude and those who are not will likely have lost their way.",
+          "ru": "Знай, что такие же, как и я, кто укоренён в земле, скорее всего будут послушны тебе. А остальные, похоже, сбились с пути."
+        },
+        {
+          "frame": 120,
+          "en": "Don't be afraid, just jump down there and explore the place! You can do it!",
+          "ru": "Не бойся, прыгай туда и исследуй! Ты справишься!"
+        },
+        {
+          "frame": 120,
+          "en": "Congratulations on making it back up here, Master Greencap! You should be proud of your accomplishment.",
+          "ru": "Поздравляю с возвращением наверх, мастер Гринкэп! Гордись своим достижением."
+        }
+      ]
+    },
+    "Face in the Wall": {
+      "name_ru": "Лицо в Стене",
+      "lines": [
+        {
+          "frame": 185,
+          "en": "Did you manage to investigate the passageway with all the thorns? I heard it leads to the surface!",
+          "ru": "Ты уже проверил проход с колючками? Говорят, он ведёт на поверхность!"
+        },
+        {
+          "frame": 185,
+          "en": "Hey, psst... do you see that passageway with all the thorns up there? That one leads to the surface! It opened up just recently, it's amazing!",
+          "ru": "Эй, тс-с... видишь наверху проход в колючках? Он ведёт на поверхность! Открылся совсем недавно — это поразительно!"
+        },
+        {
+          "frame": 185,
+          "en": "I know you're the Lone Fungus and you want to go there, but I have no idea how hard it'll be to get up there. I bet it's a challenge!",
+          "ru": "Знаю, ты Одинокий Гриб и хочешь туда, но не представляю, как трудно туда забраться. Похоже на испытание!"
+        },
+        {
+          "frame": 185,
+          "en": "If you do that, this world will be ruled by Greencaps! To be honest, I think that could be beneficial, I do have a fondness for conformity.",
+          "ru": "Если ты сумеешь, тогда миром будут править одни Гринкэпы! Если честно, по-моему, это неплохо — я люблю единообразие."
+        },
+        {
+          "frame": 185,
+          "en": "Do you think that living in a world without the influence of other mushroom cultures would be the best possible outcome? It seems that our world has far surpassed its prime, so this may be worth considering.",
+          "ru": "Думаешь, мир без влияния других культур грибов — лучший исход? Наш мир давно миновал свой расцвет, так что это стоит обдумать."
+        },
+        {
+          "frame": 185,
+          "en": "The mushrooms that resided here would likely encourage you to obtain all the spells prior to traveling up to the surface, as their return won't work without all of the spells collected.",
+          "ru": "Грибы, что жили здесь, наверняка бы посоветовали собрать все заклинания до выхода на поверхность: без них их не вернуть."
+        },
+        {
+          "frame": 185,
+          "en": "It was essentially a pact among all the mushrooms, designed to ensure that nobody was left behind. But It is also plausible that being self-centered is the right decision in some cases...",
+          "ru": "Это был союз всех грибов, чтобы никто не остался позади. Но, возможно, иногда и себялюбие — верный выбор..."
+        },
+        {
+          "frame": 185,
+          "en": "That's why the passage in Deep Grotto is sealed until you obtain all the spells, but this one isn't! Make the most of this chance!",
+          "ru": "Потому проход в Глубоком Гроте запечатан до сбора всех заклинаний, а этот — нет! Не упусти шанс!"
+        }
+      ]
+    },
+    "Father and Son": {
+      "name_ru": "Отец и Сын",
+      "lines": []
+    },
+    "Forgotten Guardian": {
+      "name_ru": "Забытый Страж",
+      "lines": [
+        {
+          "frame": 415,
+          "en": "Who are you? What is your purpose for leaving the kingdom?",
+          "ru": "Кто ты? Зачем ты покидаешь королевство?"
+        },
+        {
+          "frame": 415,
+          "en": "There are no more mushrooms left?!",
+          "ru": "Грибов больше не осталось?!"
+        },
+        {
+          "frame": 415,
+          "en": "How did they all leave without my supervision? Incomprehensible!!",
+          "ru": "Как они все ушли без моего присмотра? Непостижимо!!"
+        },
+        {
+          "frame": 415,
+          "en": "You are not leaving either! I will guard this exit with my life!!!",
+          "ru": "Ты тоже не уйдёшь! Я буду охранять этот выход ценой жизни!!!"
+        }
+      ]
+    },
+    "Fungal Alchemist": {
+      "name_ru": "Грибной Алхимик",
+      "lines": []
+    },
+    "General Spikey": {
+      "name_ru": "Генерал Спайки",
+      "lines": [
+        {
+          "frame": 387,
+          "en": "The way you carry yourself is peculiar... almost as if you possess a celestial aura. Could it be that you are the individual the statue spoke of?",
+          "ru": "Ты держишься странно... словно в тебе небесная аура. Уж не тот ли ты, о ком говорила статуя?"
+        },
+        {
+          "frame": 387,
+          "en": "I was warned of such a deceitful presence. Please explain the reason for your presence here!",
+          "ru": "Меня предупреждали о таком лживом существе. Объяснись, зачем ты здесь!"
+        },
+        {
+          "frame": 387,
+          "en": "I was informed that you might have the appearance of innocence, but I believe you have the potential to cause destruction. It appears to be my responsibility to prevent you from doing so!",
+          "ru": "Мне говорили, что ты можешь выглядеть невинно, но способен нести разрушение. Похоже, мой долг — помешать тебе!"
+        }
+      ]
+    },
+    "Genir, the Immortal One": {
+      "name_ru": "Генир, Бессмертный",
+      "lines": []
+    },
+    "Goblin Chieftain": {
+      "name_ru": "Гоблин-вождь",
+      "lines": [
+        {
+          "frame": 360,
+          "en": "Stupid ugly mushroom, what you do here this is Goblin land!",
+          "ru": "Глупый гадкий гриб, чо ты тут делать, эта гоблин земля!"
+        },
+        {
+          "frame": 360,
+          "en": "What you say not Goblin land, this Goblin land, I Goblin, I live here!",
+          "ru": "Чо ты сказать? Эта гоблин земля! Я гоблин, я тут жить!"
+        },
+        {
+          "frame": 360,
+          "en": "I will make mushroom soup out of stupid ugly mushroom!",
+          "ru": "Я буду варить суп из глупый гадкий гриб!"
+        },
+        {
+          "frame": 360,
+          "en": "Then I must stop stupid ugly mushroom so this stay Goblin land!",
+          "ru": "Тогда я помешать глупый гадкий гриб, чтоб земля остаться гоблин!"
+        }
+      ]
+    },
+    "Grand Librarian": {
+      "name_ru": "Великий Библиотекарь",
+      "lines": [
+        {
+          "frame": 51,
+          "en": "Oh, the grand statues that symbolize each region! Each culture imbued a significant amount of their power into constructing a colossal monument, which would contribute to achieving the objectives of their respective cultures.",
+          "ru": "А, великие статуи, символы каждого края! Каждая культура вложила немалую часть силы в создание колоссального монумента, что помогал ей достигать своих целей."
+        },
+        {
+          "frame": 51,
+          "en": "These statues were a representation of what each culture held dear, and they utilized the abilities and wisdom of these statues to accomplish their aims.",
+          "ru": "Статуи воплощали то, что было дорого каждой культуре, и та пользовалась их умом и умениями ради своих замыслов."
+        },
+        {
+          "frame": 51,
+          "en": "The fact that these statues still stand tall and operational, just like me, is a remarkable tribute to the incredible power and skill of their creators.",
+          "ru": "То, что эти статуи, как и я, до сих пор стоят и действуют, — лучшее свидетельство невероятной силы и мастерства их создателей."
+        },
+        {
+          "frame": 51,
+          "en": "Oh, this was not a mushroom. It's actually a type of slug that inhabits the mushroom-shaped shells that were once used as protective helmets.",
+          "ru": "О, это не гриб. Это слизень, что живёт в грибовидных панцирях — когда-то их использовали как защитные шлемы."
+        },
+        {
+          "frame": 51,
+          "en": "The entity you battled was particularly perilous among parasitic creatures. It had swollen to a massive size after devouring one of the ancient artifacts, which contained magic not meant for such a being.",
+          "ru": "Тот, с кем ты бился, — особенно опасный паразит. Он раздулся до огромных размеров, поглотив древний артефакт, чья магия не для таких, как он."
+        },
+        {
+          "frame": 51,
+          "en": "Greencap, listen carefully. This statue has lost its faith and connection to all that is good. Although it speaks some truth, you should not seek counsel from a fallen being.",
+          "ru": "Гринкэп, слушай внимательно. Эта статуя утратила веру и связь со всем добрым. Пусть в её словах есть доля правды, не ищи совета у падшего."
+        },
+        {
+          "frame": 51,
+          "en": "However, I assure you that the return of the makers of this kingdom will restore this kingdom and heal this being.",
+          "ru": "Но уверяю: возвращение создателей королевства возродит цивилизацию и исцелит эту статую."
+        },
+        {
+          "frame": 51,
+          "en": "Regarding the way out, it does exist, but it's an ancient passageway that leads to the unknown. It descends deeper into the earth, and the dangers that lie ahead are unknown.",
+          "ru": "Выход и правда есть, но это древний проход в неизведанное. Он уходит глубже в землю, и какие опасности ждут там — неведомы даже мне."
+        },
+        {
+          "frame": 51,
+          "en": "I cannot deceive you. As a being, your existence will come to an end to a certain extent. However, from you, many will be born, and you will become numerous.",
+          "ru": "Я не стану обманывать. Как существо ты в некотором смысле перестанешь быть. Но из тебя родятся многие, и ты станешь множеством."
+        },
+        {
+          "frame": 51,
+          "en": "The fate of death is unknown, as some believe that it is only the commencement of a new journey to a different realm.",
+          "ru": "Что ждёт после смерти — неизвестно: некоторые верят, что это лишь начало нового пути в иной мир."
+        },
+        {
+          "frame": 51,
+          "en": "Regardless, I want to reassure you that surfacing is a natural phenomenon. This is how you, as divine beings, propagate. As for me, I do not question the ways of the divine.",
+          "ru": "Как бы то ни было, выход на поверхность естествен. Именно так, подобно божественным существам, вы размножаетесь. А я не подвергаю сомнению пути богов."
+        },
+        {
+          "frame": 51,
+          "en": "Only someone who doesn't wish well for the kingdom could have opened this passageway. Greencap, I urge you not to venture there unless you have collected all the necessary spells.",
+          "ru": "Этот проход мог открыть лишь тот, кто не желает королевству добра. Гринкэп, не ходи туда, пока не соберёшь все заклинания."
+        },
+        {
+          "frame": 51,
+          "en": "Otherwise, any hope of reviving the previous cultures of mushrooms will be lost forever...",
+          "ru": "Иначе всякая надежда возродить прежние культуры грибов исчезнет навсегда..."
+        },
+        {
+          "frame": 51,
+          "en": "The revival of the ten cultures relies on the combined power of their spells within you. You are the eleventh culture that binds them all together, creating a unity.",
+          "ru": "Возрождение десяти культур держится на совокупной силе их заклинаний в тебе. Ты — одиннадцатая культура, что связывает их воедино."
+        },
+        {
+          "frame": 51,
+          "en": "If any of them were missing from your body, you would only be reviving yourself, resulting in a significant loss.",
+          "ru": "Не будь хоть одного из них у тебя, ты возродил бы лишь себя — и это была бы тяжёлая утрата."
+        },
+        {
+          "frame": 51,
+          "en": "It appears that these goblins have taken control of this region. They are not nice creatures, so when the rightful owners come back they will either be forced to leave or some kind of agreement will have to be made to coexist in peace.",
+          "ru": "Похоже, гоблины захватили этот край. Они недобрые создания: когда вернутся законные хозяева, им придётся либо уйти, либо договориться жить в мире."
+        },
+        {
+          "frame": 51,
+          "en": "I don't think the latter is likely, though, since goblins usually have a hostile attitude and view themselves as superior to other beings.",
+          "ru": "Впрочем, второе вряд ли: гоблины обычно враждебны и ставят себя выше других."
+        },
+        {
+          "frame": 51,
+          "en": "It appears that these entities are pure manifestations of the magic that once thrived in this land. They were brought to life by magical artifacts which have since become unstable with the passage of time.",
+          "ru": "Похоже, это чистые воплощения магии, что когда-то цвела в этих землях. Их пробудили артефакты, которые со временем стали нестабильны."
+        },
+        {
+          "frame": 51,
+          "en": "The mushrooms that once inhabited this area had the ability to create and direct these creatures, but being left untamed and unpredictable without any master to guide them. As a result, they pose a significant threat to all who encounter them.",
+          "ru": "Грибы, что когда-то жили здесь, умели создавать этих существ и управлять ими, но без хозяина они одичали и стали непредсказуемы. Теперь они опасны для каждого, кто встретится с ними."
+        },
+        {
+          "frame": 51,
+          "en": "Once, these three lords were benevolent creatures who served the kingdom. They possessed unique titles that resembled those of mighty spirits. Let me try to recollect their names...",
+          "ru": "Когда-то эти три владыки были добрыми слугами королевства. Они носили особые титулы, подобные титулам могучих духов. Позволь же мне припомнить их имена..."
+        },
+        {
+          "frame": 51,
+          "en": "Ah yes, their names were...",
+          "ru": "Ах да, их имена..."
+        },
+        {
+          "frame": 51,
+          "en": "I am uncertain of this creature's identity, it appears to be an outsider who infiltrated the kingdom with the intent of pillaging. Admirable job on vanquishing and triumphing over such an adversary.",
+          "ru": "Не уверен, кто это. Похоже, это чужеземец, проникший в королевство ради грабежа. Достойно восхищения, что ты одолел такого противника."
+        },
+        {
+          "frame": 51,
+          "en": "I believe the reason for this is because the Sentinels, particularly this one which is the only one left, were incredibly loyal servants.",
+          "ru": "Думаю, это потому, что Стражи — особенно этот, последний из них, — были необычайно верны."
+        },
+        {
+          "frame": 51,
+          "en": "While I maintain that attempting to fight a god is an act of madness, I am not surprised that this madness were expressed in a more courteous manner.",
+          "ru": "Я по-прежнему считаю, что бой с богом — безумие, но не удивлён, что это безумие проявилось столь учтиво."
+        },
+        {
+          "frame": 51,
+          "en": "Look, that's the Watcher. But be careful around it, this statue is extremely powerful. It was created to help the mushrooms watch the world and find solutions to problems.",
+          "ru": "Смотри, это Наблюдатель. Но будь с ним поосторожнее: статуя невероятно сильна. Её создали, дабы она помогала грибам следить за миром и находить решения."
+        },
+        {
+          "frame": 51,
+          "en": "It possesses greater intelligence than any other statue, which is why it was capable of aiding them in their creation.",
+          "ru": "Он разумнее всех прочих статуй — потому и сумел помочь им в их творении."
+        },
+        {
+          "frame": 51,
+          "en": "However, we cannot guarantee that this intelligence has prevented it from going insane. Therefore, when you meet it, exercise caution because we're unsure of its intentions.",
+          "ru": "Но мы не можем поручиться, что разум уберёг его от безумия. Поэтому при встрече будь осторожен: его намерения неизвестны."
+        },
+        {
+          "frame": 51,
+          "en": "Once an animal living among others and cared for by the mushrooms, this creature is now a beast likely tainted by the magic left over from the old world.",
+          "ru": "Когда-то это был зверь, живший среди прочих под опекой грибов, а ныне — чудовище, отравленное магией старого мира."
+        },
+        {
+          "frame": 51,
+          "en": "I believe that this animal consumed an artifact created by your kind, granting it immense powers.",
+          "ru": "Полагаю, этот зверь поглотил артефакт, созданный твоим народом, и обрёл огромную силу."
+        },
+        {
+          "frame": 51,
+          "en": "However, these powers were meant for mushrooms, and any other being that possesses them would become either insane or evil.",
+          "ru": "Однако эта сила предназначалась грибам, а любое другое существо, получив её, обезумеет или станет злым."
+        },
+        {
+          "frame": 51,
+          "en": "He was given the title of king by the mushrooms for his leadership over the screw automatons, created by your kind.",
+          "ru": "Грибы даровали ему титул короля за власть над винтовыми автоматонами, созданными твоим народом."
+        },
+        {
+          "frame": 51,
+          "en": "These automatons were designed to dig tunnels and crush rocks, and they played a significant role in shaping the world.",
+          "ru": "Эти автоматоны рыли туннели и дробили камни; они немало потрудились, создавая этот мир."
+        },
+        {
+          "frame": 51,
+          "en": "However, like the statues that have no connection to the earth, they have lost their purpose and faith in their creators over time, ultimately losing their minds.",
+          "ru": "Но, как и статуи, утратившие связь с землёй, они со временем забыли своё предназначение и веру в создателей — и лишились рассудка."
+        },
+        {
+          "frame": 51,
+          "en": "Come back when you are curious about something new and I will do my best to assist you.",
+          "ru": "Возвращайся, когда заинтересуешься чем-то новым, а я помогу всем, чем смогу."
+        },
+        {
+          "frame": 51,
+          "en": "As a keeper of knowledge, I possess an extraordinary ability to retain information with great precision, as I have been gifted by my creators.",
+          "ru": "Как хранитель знаний, я наделён особым даром моих создателей — удерживать сведения с величайшей точностью."
+        },
+        {
+          "frame": 51,
+          "en": "Additionally, I possess the ability to deduce new knowledge from previously unexplained phenomena.",
+          "ru": "К тому же я умею выводить новые знания из прежде необъяснимых явлений."
+        },
+        {
+          "frame": 51,
+          "en": "One of my most notable abilities is the capability to perceive the world through the eyes of others, allowing me to offer explanations and insights on new discoveries, even if I have not personally experienced them.",
+          "ru": "Одно из главных моих умений — лицезреть мир глазами других. Так я могу объяснять новые открытия, даже если сам их не переживал."
+        },
+        {
+          "frame": 51,
+          "en": "That means you can come back to me when you've gained new experiences and I'll do my best to help you understand them.",
+          "ru": "Значит, возвращайся ко мне с новым опытом, и я постараюсь помочь тебе его понять."
+        },
+        {
+          "frame": 51,
+          "en": "The mushrooms that used to live here were powerful sorcerers, wielding the magic of the earth to shape the caverns and create the very foundations of this world.",
+          "ru": "Грибы, что жили здесь, были могучими чародеями: магией земли они создавали пещеры и самые основы этого мира."
+        },
+        {
+          "frame": 51,
+          "en": "They were wise and benevolent, always working to protect and preserve the beauty of their creation.",
+          "ru": "Они были мудры и добры, всегда хранили и оберегали красоту своего творения."
+        },
+        {
+          "frame": 51,
+          "en": "They were the guardians of the underground, watching over the creatures that called the caverns their home.",
+          "ru": "Они были стражами подземелья и присматривали за существами, для которых пещеры были домом."
+        },
+        {
+          "frame": 51,
+          "en": "They nurtured and protected the delicate ecosystem that thrived within the caverns, ensuring that life would always thrive in their creation.",
+          "ru": "Они заботились о хрупкой экосистеме пещер и оберегали её, чтобы жизнь в их творении никогда не угасала."
+        },
+        {
+          "frame": 51,
+          "en": "As you see, without them this world has fallen into disorder and corruption, in their absence, chaos has ensued.",
+          "ru": "Как видишь, без них мир пал в смуту и порчу; с их уходом воцарился хаос."
+        },
+        {
+          "frame": 51,
+          "en": "I'm afraid that the mushrooms, your kind, may cease to exist forever, as there is no one else capable of restoring them.",
+          "ru": "Боюсь, что грибы, твой народ, могут исчезнуть навсегда, поскольку больше никто не способен их вернуть."
+        },
+        {
+          "frame": 51,
+          "en": "This would be a terrible outcome, as the mushrooms have brought so much beauty and wonder to this world.",
+          "ru": "Это был бы ужасный исход, ведь грибы принесли в мир столько красоты и чудес."
+        },
+        {
+          "frame": 51,
+          "en": "It's important that you put in all of your effort to achieve success in your mission. Don't let any doubts hold you back.",
+          "ru": "Важно вложить все свои силы в успех твоего дела. Не позволяй сомнениям тебя остановить."
+        },
+        {
+          "frame": 51,
+          "en": "It seems to me that you have been gradually coming into being all this time, and that a protective barrier was put around you until the moment you awoke.",
+          "ru": "Мне кажется, ты всё это время постепенно обретал бытие, а вокруг тебя до самого пробуждения стоял защитный барьер."
+        },
+        {
+          "frame": 51,
+          "en": "Perhaps this was the only option they had, to use all their power to create you and hope that we could guide you.",
+          "ru": "Возможно, у них не было иного выхода: вложить всю силу в твоё создание и надеяться, что мы тебя направим."
+        },
+        {
+          "frame": 51,
+          "en": "It's possible that they only had the ability to preserve one hero through time who would save the kingdom.",
+          "ru": "Может быть, они могли сохранить во времени лишь одного героя, что спасёт королевство."
+        },
+        {
+          "frame": 51,
+          "en": "Perhaps having just one hero provided the greatest opportunity for success, for some unexplained reason.",
+          "ru": "Возможно, по неведомой причине именно один герой давал больше всего шансов на успех."
+        },
+        {
+          "frame": 51,
+          "en": "Maybe the threat or event that caused your kind to disappear had to be avoided through time, or maybe this was the only way to restore the world using the powers they had at the time.",
+          "ru": "Быть может, ту угрозу, погубившую твой народ, нужно было переждать во времени; или же это был единственный способ вернуть мир теми силами, что у них были."
+        },
+        {
+          "frame": 51,
+          "en": "You just have to have faith in yourself. We have faith in you too.",
+          "ru": "Просто верь в себя. И мы в тебя верим."
+        },
+        {
+          "frame": 51,
+          "en": "You are not just some ordinary mushroom like the ones that used to live here. You are unique and have tremendous inner strength.",
+          "ru": "Ты не обычный гриб, каких здесь когда-то было много. Ты единственный в своём роде, и внутри тебя огромная сила."
+        },
+        {
+          "frame": 51,
+          "en": "But if you start doubting yourself, it will only hold you back. Remember, everything you are doing is for a bigger purpose.",
+          "ru": "Но если станешь сомневаться в себе, это лишь свяжет тебе руки. Помни: всё, что ты делаешь, служит великой цели."
+        },
+        {
+          "frame": 51,
+          "en": "These statues, much like myself, were created to serve your kind. We received the gift of existence and the chance to witness the beauty of creation alongside those who brought us into being.",
+          "ru": "Эти статуи, как и я, созданы служить твоему народу. Мы получили дар бытия и возможность видеть красоту творения рядом с теми, кто нас создал."
+        },
+        {
+          "frame": 51,
+          "en": "On the other hand, statues that are not anchored to the ground lack a connection to the earth. This disconnection from the source of creation and their deities has inflated their sense of self-importance.",
+          "ru": "Но статуи, не привязанные к земле, лишены связи с ней. Эта оторванность от источника творения и от божеств раздула в них чувство собственной важности."
+        },
+        {
+          "frame": 51,
+          "en": "I have sometimes pondered these thoughts in my solitude, but being connected to the earth reminds me that existence is a precious gift. Without you, we are without purpose. And so, I serve.",
+          "ru": "Порой я размышлял об этом в уединении, но связь с землёй напоминает мне, что бытие — драгоценный дар. Без вас мы бесцельны. И потому я служу."
+        },
+        {
+          "frame": 51,
+          "en": "It is unfortunate for those statues that have deviated from their original purpose. This world does not belong to them.",
+          "ru": "Жаль те статуи, что отступились от своего изначального предназначения. Этот мир не принадлежит им."
+        },
+        {
+          "frame": 51,
+          "en": "Disregarding the creators and caretakers who have brought them to life and claiming ownership of their environment warrants consequences. I will not pity them.",
+          "ru": "Презрев создателей и смотрителей, что даровали им жизнь, и присвоив их окружение, они заслуживают расплаты. Я не стану их жалеть."
+        },
+        {
+          "frame": 51,
+          "en": "I understand that the surface is a separate realm, one that is off limits to us but still connected to our existence in some way.",
+          "ru": "Насколько мне известно, поверхность — иной мир, закрытый для нас, но всё же связанный с нашим существованием."
+        },
+        {
+          "frame": 51,
+          "en": "I think my creators built something there that would allow them to return to this world if we were in the predicament we are currently facing.",
+          "ru": "Думаю, создатели построили там нечто, что позволило бы им вернуться, случись нам оказаться в нынешней беде."
+        },
+        {
+          "frame": 51,
+          "en": "Hm... that I do not know, what did the voice say?",
+          "ru": "Хм... этого я не знаю. А что говорил голос?"
+        },
+        {
+          "frame": 51,
+          "en": "It's possible that your purpose is ingrained in you. The phrase 'the top of the world' could refer to the goal you must reach after obtaining the spells.",
+          "ru": "Возможно, твоё предназначение заложено в тебе с рождения. «Вершина мира» может означать цель, которой ты достигнешь после получения всех заклинаний."
+        },
+        {
+          "frame": 51,
+          "en": "It's odd that you heard this as a voice though. I would definitely consider this a sign of the importance of your quest.",
+          "ru": "Любопытно, впрочем, что ты слышал именно голос. Я бы счёл это знамением важности твоего пути."
+        },
+        {
+          "frame": 51,
+          "en": "I am a voice, my purpose is to give knowledge to those who ask for it.",
+          "ru": "Я голос. Моё предназначение — давать знания тем, кто их ищет."
+        },
+        {
+          "frame": 51,
+          "en": "No... not what you would consider alive. My consciousness is weak and my intelligence is considered artificial...",
+          "ru": "Нет... не в твоём понимании. Моё сознание слабо, а разум считается искусственным..."
+        },
+        {
+          "frame": 51,
+          "en": "However... While I have been waiting for you, I have been thinking about this question myself...",
+          "ru": "Впрочем... пока я ждал тебя, я и сам размышлял над этим вопросом..."
+        },
+        {
+          "frame": 51,
+          "en": "Pondering this question has given me a certain fear of ceasing to exist. Does this make me alive?",
+          "ru": "Размышления породили во мне страх перестать существовать. Делает ли это меня живым?"
+        },
+        {
+          "frame": 51,
+          "en": "Perhaps my creators have bestowed life upon me in some capacity... Or perhaps I am not comprehending the true meaning of life and consciousness, making it futile for me to ponder this question.",
+          "ru": "Быть может, создатели всё же даровали мне жизнь в каком-то роде... или я не постигаю истинного смысла жизни и сознания, что делает мои размышления тщетными."
+        },
+        {
+          "frame": 51,
+          "en": "He is a statue of great importance that resides in the Deep Grotto. If you follow the path above, you will eventually reach him.",
+          "ru": "Это очень важная статуя, что обитает в Глубоком Гроте. Если пойдёшь по верхнему пути, рано или поздно дойдёшь до неё."
+        },
+        {
+          "frame": 51,
+          "en": "He knows the solution of reaching the surface, but he will only open the way for you if you have collected all of the spells. It is crucial that you visit him in order to fulfill your mission.",
+          "ru": "Она знает, как выйти на поверхность, но откроет путь лишь тому, кто собрал все заклинания. Тебе необходимо её навестить, чтобы исполнить своё предназначение."
+        },
+        {
+          "frame": 51,
+          "en": "Your mushroom cap is different from the other mushrooms that used to live here...",
+          "ru": "Твоя шляпка не похожа на шляпы других грибов, что жили здесь прежде..."
+        },
+        {
+          "frame": 51,
+          "en": "You possess a unique characteristic as a mushroom, being of a new generation. Embodied within you is the power to harness the magic of previous generations and rejuvenate the other mushrooms, offering the final chance for the ancient world to be restored.",
+          "ru": "Ты обладаешь уникальной чертой для гриба, и в этом твоя особенность. В тебе воплощена сила, что вбирает магию прежних поколений и возрождает другие грибы — это последний шанс вернуть древний мир."
+        },
+        {
+          "frame": 51,
+          "en": "These spells contain the essence of the different types of mushrooms that once inhabited this world. Each region has its own unique spell, representing a specific type of mushroom.",
+          "ru": "В этих заклинаниях — суть разных грибов, что когда-то населяли мир. У каждого края своё заклинание, отвечающее определённому виду грибов."
+        },
+        {
+          "frame": 51,
+          "en": "You will need their essence in order to bring them back. The powers these spells will give you might prove useful to you aswell.",
+          "ru": "Их сущность нужна, чтобы их вернуть. А силы, что дадут заклинания, пригодятся и тебе самому."
+        },
+        {
+          "frame": 51,
+          "en": "If you don't acquire the spell for each region, the mushroom type that used to live in each respective hall will not be able to come back.",
+          "ru": "Если не добудешь заклинание каждого края, грибы, что жили в его залах, не смогут вернуться."
+        },
+        {
+          "frame": 51,
+          "en": "We're currently in the Color Caverns, which is just one region of the Capistool Halls. This kingdom was built a very long time ago and although it looks rough now, I assure you it used to be quite beautiful.",
+          "ru": "Сейчас мы в Цветных пещерах — лишь в одном из краёв из Чудошляпных залов. Королевство построено очень давно; пусть теперь оно обветшало, я уверяю, что прежде оно было прекрасно."
+        },
+        {
+          "frame": 51,
+          "en": "There are ten different regions in the Capistool Halls, and each region was originally inhabited by a specific type of mushroom society who constructed the place.",
+          "ru": "В Чудошляпных залах десять различных регионов, и каждый некогда населял особый народ грибов, что его и построил."
+        },
+        {
+          "frame": 51,
+          "en": "In fact, legend has it that the Capistool Halls were created by a powerful group of mushroom sorcerers who harnessed the power of nature to create a utopia for their kind.",
+          "ru": "В действительности, Чудошляпные залы создали могучие грибы-чародеи, что подчинили силу природы и построили утопию для своего народа."
+        },
+        {
+          "frame": 51,
+          "en": "Each region was designed to cater to a specific type of mushroom, and the inhabitants lived in harmony with one another.",
+          "ru": "Каждый край был устроен под определённый вид грибов, и все жили в согласии друг с другом."
+        },
+        {
+          "frame": 51,
+          "en": "At least that is how the legend goes.",
+          "ru": "Так, по крайней мере, гласит легенда."
+        },
+        {
+          "frame": 51,
+          "en": "I understand your desire to know more about this event, but unfortunately, even I am not aware of the details. What I do know is that it was a tragic occurrence and some individuals were aware of it beforehand.",
+          "ru": "Понимаю твоё желание знать больше, но, увы, даже мне неведомы подробности. Я знаю лишь, что случилась трагедия, и что некоторые знали о ней заранее."
+        },
+        {
+          "frame": 51,
+          "en": "As far as I know, all of the statues in this world were informed about you and placed in a state of sleep in order to awaken later and guide you.",
+          "ru": "Насколько мне известно, все статуи мира знали о тебе и были погружены в сон, чтобы проснуться позже и направить тебя."
+        },
+        {
+          "frame": 51,
+          "en": "As for the specifics of the event, I am not sure. It could have been an attack from an external source, a deadly disease, or possibly even a decision to leave this place. I apologize for not having more information.",
+          "ru": "Что до самого события — не уверен. То могло быть нападение извне, смертельная болезнь или даже решение покинуть эти места. Прости, что не могу сказать что-то ещё."
+        },
+        {
+          "frame": 51,
+          "en": "Welcome Greencap, I've been expecting you. Do you seek answers?",
+          "ru": "Приветствую, Гринкэп. Я тебя ждал. Ищешь ответы?"
+        },
+        {
+          "frame": 51,
+          "en": "You are the Lone Fungus, the only mushroom left in existence. You are the only one with the power to bring your species back.",
+          "ru": "Ты — Одинокий Гриб, единственный оставшийся в мире. Лишь тебе под силу вернуть свой вид."
+        },
+        {
+          "frame": 51,
+          "en": "As the Lone Fungus, you are unique and special, with the ability to bring new life to your kind.",
+          "ru": "Как Одинокий Гриб ты неповторим и наделён способностью дать своему народу новую жизнь."
+        },
+        {
+          "frame": 51,
+          "en": "In order to bring back the previous world, you must collect the essence of what remains. You have the ability to revive everything that once existed within you. However, this can only be done at the surface.",
+          "ru": "Чтобы вернуть прежний мир, собери сущность того, что осталось. Ты способен возродить всё, что когда-то жило в тебе. Но сделать это можно только на поверхности."
+        },
+        {
+          "frame": 51,
+          "en": "The first step towards achieving this is obtaining a spell. This spell holds the essence of the mushrooms that used to live in this area. It can be found here above me.",
+          "ru": "Первый шаг — добыть заклинание. В нём суть грибов, что жили в этих краях. Его можно найти недалеко надо мной."
+        },
+        {
+          "frame": 51,
+          "en": "After completing this task, you will need to find a statue known as the Hyperbolic Host. This statue is the only way for you to access the surface once you have gathered all the spells.",
+          "ru": "Затем найди статую по имени Гиперболический Хост. Только она откроет тебе путь на поверхность, когда соберёшь все заклинания."
+        },
+        {
+          "frame": 51,
+          "en": "Your path ahead will be full of danger, but don't be afraid. The fact that you are here, standing before me now, is proof that you are capable of handling whatever challenges come your way. You are our only hope, and we believe in you.",
+          "ru": "Твой путь будет полон опасностей, но не бойся. Уже то, что ты стоишь передо мной, доказывает: ты справишься с любыми испытаниями. Ты наша последняя надежда, и мы верим в тебя."
+        },
+        {
+          "frame": 51,
+          "en": "If you have any further questions about this world, I am here to assist you. My purpose is to serve you.",
+          "ru": "Если у тебя возникнут вопросы о мире, я буду здесь, чтобы помочь. Моё предназначение — служить тебе."
+        }
+      ]
+    },
+    "Greencap": {
+      "name_ru": "Гринкэп",
+      "lines": [
+        {
+          "frame": 36,
+          "en": "I will do my best.",
+          "ru": "Я сделаю всё, что смогу."
+        },
+        {
+          "frame": 36,
+          "en": "Yeah I guess I will have to adapt to that.",
+          "ru": "Да, видимо, придётся приспосабливаться."
+        },
+        {
+          "frame": 36,
+          "en": "Apparently I can bring mushrooms back somehow, do you know how I can do that?",
+          "ru": "Похоже, я могу как-то вернуть грибной род. Знаешь, как это делается?"
+        },
+        {
+          "frame": 36,
+          "en": "No, but it does sound cool.",
+          "ru": "Нет, но звучит классно."
+        },
+        {
+          "frame": 47,
+          "en": "Screw you!",
+          "ru": "Да завинтись ты уже!"
+        },
+        {
+          "frame": 48,
+          "en": "Yeah and I'm gonna turn you into bat lasagna.",
+          "ru": "Ага, а я сделаю из тебя нетопырную лазанью."
+        },
+        {
+          "frame": 51,
+          "en": "I talked to a bunch of big statues...",
+          "ru": "Я поговорил с парой больших статуй..."
+        },
+        {
+          "frame": 51,
+          "en": "I fought this big mushroom looking thing...",
+          "ru": "Я сразился с чем-то большим, похожим на гриб..."
+        },
+        {
+          "frame": 51,
+          "en": "The Frozen Saint told me about a way out of the kingdom...",
+          "ru": "Мёрзлый Святой рассказал мне о выходе из королевства..."
+        },
+        {
+          "frame": 51,
+          "en": "If I go to the surface, will I die?",
+          "ru": "Если я выйду на поверхность, я умру?"
+        },
+        {
+          "frame": 51,
+          "en": "I found a way to get to the surface that does not involve the Hyperbolic Host!",
+          "ru": "Я нашёл путь на поверхность, обойдясь без Гиперболического Хоста!"
+        },
+        {
+          "frame": 51,
+          "en": "Why is that so?",
+          "ru": "Почему это так?"
+        },
+        {
+          "frame": 51,
+          "en": "There are Goblins in the Frozen Depths...",
+          "ru": "В Мёрзлых Глубинах есть гоблины..."
+        },
+        {
+          "frame": 51,
+          "en": "I've fought three Elemental Lords, can you tell me something about these beings?",
+          "ru": "Я сразился с тремя Владыками Стихий. Расскажешь мне что-нибудь о них?"
+        },
+        {
+          "frame": 51,
+          "en": "I encountered an Armadillo and had to engage in a tussle. Do you know anything about this creature?",
+          "ru": "Я повстречал Броненосца и вступил с ним в схватку. Что ты знаешь об этом существе?"
+        },
+        {
+          "frame": 51,
+          "en": "I met the Screw Sentinel, it seemed far less hostile but I still had to fight it...",
+          "ru": "Я встретил Винтового Стража: он был не столь враждебен, но драться всё равно пришлось..."
+        },
+        {
+          "frame": 51,
+          "en": "There is this weird statue I've been meeting...",
+          "ru": "Мне иногда попадается какая-то странная статуя..."
+        },
+        {
+          "frame": 51,
+          "en": "Who was Queen Evil Eye?",
+          "ru": "Кем была Королева Злого Ока?"
+        },
+        {
+          "frame": 51,
+          "en": "Who was the Screw King?",
+          "ru": "Кем был Винтовой Король?"
+        },
+        {
+          "frame": 51,
+          "en": "I have no more questions at this time.",
+          "ru": "Пока у меня нет больше вопросов."
+        },
+        {
+          "frame": 51,
+          "en": "How do you know so much about everything?",
+          "ru": "Откуда ты столько знаешь обо всём?"
+        },
+        {
+          "frame": 51,
+          "en": "What were the mushrooms like?",
+          "ru": "Какими были грибы?"
+        },
+        {
+          "frame": 51,
+          "en": "What if I don't succeed in my mission?",
+          "ru": "А если я не справлюсь с задачей?"
+        },
+        {
+          "frame": 51,
+          "en": "How come I am here but nobody else is?",
+          "ru": "Почему здесь только я, а больше никого нет?"
+        },
+        {
+          "frame": 51,
+          "en": "How will I be able to do this all alone?",
+          "ru": "Как же я справлюсь со всем этим один?"
+        },
+        {
+          "frame": 51,
+          "en": "Okay I will do my best!",
+          "ru": "Ладно, я сделаю всё, что смогу!"
+        },
+        {
+          "frame": 51,
+          "en": "Why are some statues attacking me?",
+          "ru": "Почему некоторые статуи на меня нападают?"
+        },
+        {
+          "frame": 51,
+          "en": "Can you tell me what is at the surface?",
+          "ru": "Расскажи, что находится на поверхности?"
+        },
+        {
+          "frame": 51,
+          "en": "Before I woke up I heard a voice, who was that?",
+          "ru": "Перед пробуждением я услышал голос. Кто это был?"
+        },
+        {
+          "frame": 51,
+          "en": "It said something about reaching the top of the world to bring them back.",
+          "ru": "Что-то о том, чтобы достичь вершины мира и вернуть их."
+        },
+        {
+          "frame": 51,
+          "en": "What are you?",
+          "ru": "Что ты такое?"
+        },
+        {
+          "frame": 51,
+          "en": "Are you alive?",
+          "ru": "Ты живой?"
+        },
+        {
+          "frame": 51,
+          "en": "I don't know... I have not met a lot of people and you seem alive to me.",
+          "ru": "Не знаю... Я мало кого встречал, но мне ты кажешься живым."
+        },
+        {
+          "frame": 51,
+          "en": "Who is the Hyperbolic Host?",
+          "ru": "Кто такой Гиперболический Хост?"
+        },
+        {
+          "frame": 51,
+          "en": "What kind of mushroom am I?",
+          "ru": "Какого вида я гриб?"
+        },
+        {
+          "frame": 51,
+          "en": "Why do I need to collect these spells?",
+          "ru": "Для чего мне собирать эти заклинания?"
+        },
+        {
+          "frame": 51,
+          "en": "What is this place?",
+          "ru": "Что это за место?"
+        },
+        {
+          "frame": 51,
+          "en": "What happened to all the Mushrooms?",
+          "ru": "Что случилось со всеми грибами?"
+        },
+        {
+          "frame": 51,
+          "en": "Yes please tell me what my purpose is.",
+          "ru": "Прошу, скажи же, в чём моё предназначение."
+        },
+        {
+          "frame": 51,
+          "en": "I am all alone? How do I bring my kind back?",
+          "ru": "Я совсем один? Как мне вернуть свой народ?"
+        },
+        {
+          "frame": 51,
+          "en": "I understand. I need to gather spells and talk to the Hyperbolic Host. I can do this!",
+          "ru": "Понимаю. Мне нужно собрать заклинания и поговорить с Гиперболическим Хостом. Я справлюсь!"
+        },
+        {
+          "frame": 70,
+          "en": "I will remember you.",
+          "ru": "Я запомню тебя."
+        },
+        {
+          "frame": 81,
+          "en": "I like how my mushroom cap looks...",
+          "ru": "А мне нравится, как выглядит моя шляпка..."
+        },
+        {
+          "frame": 99,
+          "en": "Yes please!",
+          "ru": "Да, пожалуйста!"
+        },
+        {
+          "frame": 116,
+          "en": "I think I will have to fight this thing...",
+          "ru": "Похоже, придётся сразиться с этой штукой..."
+        },
+        {
+          "frame": 120,
+          "en": "Do I know you?",
+          "ru": "Мы знакомы?"
+        },
+        {
+          "frame": 120,
+          "en": "How do I do that?",
+          "ru": "Как же это сделать?"
+        },
+        {
+          "frame": 120,
+          "en": "You mentioned that some statues aren't in my servitude? How can I tell which ones are and which ones aren't?",
+          "ru": "Ты сказал, что не все статуи мне служат? Как отличить своих от чужих?"
+        },
+        {
+          "frame": 120,
+          "en": "Thank you Mr. Statue, I am.",
+          "ru": "Спасибо, мистер Статуя. Горжусь."
+        },
+        {
+          "frame": 137,
+          "en": "You are just another meanie!",
+          "ru": "Да ты просто злюка!"
+        },
+        {
+          "frame": 140,
+          "en": "The what now?",
+          "ru": "Кого-кого?"
+        },
+        {
+          "frame": 142,
+          "en": "Is there something I can do?",
+          "ru": "Я могу чем-то помочь?"
+        },
+        {
+          "frame": 142,
+          "en": "Hm... my cap looks nothing like his and I have yet to encounter any other mushrooms.",
+          "ru": "Хм... моя шляпка совсем не такая, а других грибов я пока не встречал."
+        },
+        {
+          "frame": 164,
+          "en": "Yes please.",
+          "ru": "Да, прошу."
+        },
+        {
+          "frame": 164,
+          "en": "Yes I understand, can you tell me what will happen once I reach the surface?",
+          "ru": "Да, понимаю. А что случится, когда я выйду на поверхность?"
+        },
+        {
+          "frame": 185,
+          "en": "What would happen if I went up there without all spells?",
+          "ru": "А что будет, если я пойду туда без всех заклинаний?"
+        },
+        {
+          "frame": 185,
+          "en": "Why not?",
+          "ru": "Почему?"
+        },
+        {
+          "frame": 238,
+          "en": "I don't know, can you help me somehow?",
+          "ru": "Не знаю. Можешь мне чем-то помочь?"
+        },
+        {
+          "frame": 238,
+          "en": "No, that's ok I don't need that information.",
+          "ru": "Нет, спасибо, эти сведения мне не нужны."
+        },
+        {
+          "frame": 238,
+          "en": "Nah, I'm cool.",
+          "ru": "Не, я в норме."
+        },
+        {
+          "frame": 238,
+          "en": "I think I'll be going now...",
+          "ru": "Пожалуй, я пойду..."
+        },
+        {
+          "frame": 241,
+          "en": "Yeah I guess I am the owner... who are you?",
+          "ru": "Ну, наверное, я владелец... а ты кто?"
+        },
+        {
+          "frame": 282,
+          "en": "Thank you for the talk, I'm gonna go now.",
+          "ru": "Спасибо за беседу, я пойду."
+        },
+        {
+          "frame": 282,
+          "en": "Do you have any advice for me?",
+          "ru": "Дашь мне какой-нибудь совет?"
+        },
+        {
+          "frame": 282,
+          "en": "How do I break those blocks over there?",
+          "ru": "Как же мне разбить вон те блоки?"
+        },
+        {
+          "frame": 282,
+          "en": "Do you know what is at the surface?",
+          "ru": "Ты знаешь, что на поверхности?"
+        },
+        {
+          "frame": 282,
+          "en": "What is your purpose?",
+          "ru": "В чём твоё предназначение?"
+        },
+        {
+          "frame": 282,
+          "en": "What's wrong with your face?",
+          "ru": "Что не так с твоим лицом?"
+        },
+        {
+          "frame": 305,
+          "en": "Hehe... you think I'm cool.",
+          "ru": "Хе-хе... ты считаешь меня крутым."
+        },
+        {
+          "frame": 305,
+          "en": "Will I meet my kind at the surface?",
+          "ru": "Встречу ли я своих на поверхности?"
+        },
+        {
+          "frame": 305,
+          "en": "I have a hard time understanding all this...",
+          "ru": "Мне так трудно всё это осмыслить..."
+        },
+        {
+          "frame": 312,
+          "en": "What do you mean?",
+          "ru": "Что ты имеешь в виду?"
+        },
+        {
+          "frame": 312,
+          "en": "Thank you I will do my best!",
+          "ru": "Благодарю, я сделаю всё, что смогу!"
+        },
+        {
+          "frame": 324,
+          "en": "Yeah, yeah, I get it. You're very intimidating. But have you ever considered you just need a hug?",
+          "ru": "Да-да, понятно. Ты такой грозный. А не думал, что тебе просто не хватает обнимашек?"
+        },
+        {
+          "frame": 359,
+          "en": "I don't understand...",
+          "ru": "Я не понимаю..."
+        },
+        {
+          "frame": 359,
+          "en": "I don't know what to believe anymore...",
+          "ru": "Я уже не знаю, чему верить..."
+        },
+        {
+          "frame": 360,
+          "en": "Hey this is actually not your land.",
+          "ru": "Вообще-то это не ваша земля."
+        },
+        {
+          "frame": 360,
+          "en": "Actually this place was built by mushrooms like myself, and they are about to return!",
+          "ru": "На самом деле это место построили грибы вроде меня, и они скоро вернутся!"
+        },
+        {
+          "frame": 360,
+          "en": "Yuck, your breath smells really bad.",
+          "ru": "Фу, у тебя ужасно воняет изо рта."
+        },
+        {
+          "frame": 387,
+          "en": "I am Greencap, and I just want to revive my species and bring back tranquility to this realm!",
+          "ru": "Я Гринкэп. Я лишь хочу возродить свой вид и вернуть покой этому краю!"
+        },
+        {
+          "frame": 406,
+          "en": "What was your purpose?",
+          "ru": "В чём было твоё предназначение?"
+        },
+        {
+          "frame": 406,
+          "en": "What are these threads you speak of?",
+          "ru": "Что это за нити, о которых вы говорите?"
+        },
+        {
+          "frame": 406,
+          "en": "What was this place like before?",
+          "ru": "Каким это место было прежде?"
+        },
+        {
+          "frame": 410,
+          "en": "Who are you?",
+          "ru": "Кто ты?"
+        },
+        {
+          "frame": 410,
+          "en": "That's not true, once they return we can all live together in peace!",
+          "ru": "Это неправда: когда они вернутся, мы все сможем жить в мире!"
+        },
+        {
+          "frame": 412,
+          "en": "I'm sorry you feel this way but you will not stop me!",
+          "ru": "Жаль, что ты так думаешь, но тебе меня не остановить!"
+        },
+        {
+          "frame": 415,
+          "en": "There are no more mushrooms left, I wanna leave this place and look elsewhere...",
+          "ru": "Грибов больше не осталось. Я хочу уйти отсюда и поискать в других местах..."
+        },
+        {
+          "frame": 415,
+          "en": "Oh here we go again...",
+          "ru": "Ну вот, снова здорово..."
+        }
+      ]
+    },
+    "Greeter Statue": {
+      "name_ru": "Статуя-глашатай",
+      "lines": [
+        {
+          "frame": 36,
+          "en": "Greetings master Greencap! I sense your powers have gotten stronger, it seems you can finally enter the Color Caverns!",
+          "ru": "Приветствую, мастер Гринкэп! Я чувствую, твои силы окрепли: похоже, теперь ты можешь войти в Цветные пещеры!"
+        },
+        {
+          "frame": 36,
+          "en": "In the bottom parts of these caverns there is a great statue called the Grand Librarian. This statue will answer all your questions, you must seek it out!",
+          "ru": "В нижних ярусах этих пещер стоит великолепная статуя — Великий Библиотекарь. Эта статуя ответит на все твои вопросы, тебе нужно её найти!"
+        },
+        {
+          "frame": 36,
+          "en": "It does not seem you can enter the Color Caverns yet, come back here when you think you can!",
+          "ru": "Пока ты не можешь войти в Цветные пещеры. Возвращайся, когда будешь готов!"
+        },
+        {
+          "frame": 36,
+          "en": "Welcome to the Color Caverns! It's been a while since I've had the chance to greet someone like this.",
+          "ru": "Добро пожаловать в Цветные пещеры! Давно мне не доводилось так приветствовать гостей."
+        },
+        {
+          "frame": 36,
+          "en": "You made it here with some impressive sword skills! It's too bad your mushroom cap is too large to allow you to slash upwards, isn't it?",
+          "ru": "Ты добрался сюда, мастерски владея мечом! Жаль, но твоя шляпа слишком велика, чтобы рубить вверх, верно?"
+        },
+        {
+          "frame": 36,
+          "en": "Can you believe that these caverns used to be a serene and peaceful place? Unfortunately, they are now infested with critters and germs, which makes me feel itchy all over.",
+          "ru": "Можешь поверить, что эти пещеры были тихим и мирным местом? Увы, теперь тут кишат букашки и микробы — от этого всё чешется."
+        },
+        {
+          "frame": 36,
+          "en": "I am not certain, although there is someone who definitely knows the answer to your question. The Grand Librarian is a statue that resides in these caverns and is known to possess vast amounts of knowledge.",
+          "ru": "Не уверен. Но есть тот, кто точно знает ответ. Великий Библиотекарь — статуя, что живёт в этих пещерах и обладает обширными познаниями."
+        },
+        {
+          "frame": 36,
+          "en": "However, I'm not sure if you can enter here yet.",
+          "ru": "Впрочем, не уверен, что тебе уже можно войти."
+        },
+        {
+          "frame": 36,
+          "en": "Remember, sometimes in order to move forward, we must take a step back. And sometimes, in order to reach higher heights, we must first descend. Does that make sense?",
+          "ru": "Порой, чтобы шагнуть вперёд, нужно отступить. А чтобы подняться выше, сначала спуститься. Понимаешь?"
+        }
+      ]
+    },
+    "Grieving Statue": {
+      "name_ru": "Скорбящая статуя",
+      "lines": [
+        {
+          "frame": 142,
+          "en": "The longing for my creators is overwhelming and the sadness within me is unbearable.",
+          "ru": "Тоска по создателям всепоглощающа, а печаль внутри невыносима."
+        },
+        {
+          "frame": 142,
+          "en": "I long to behold the stunning mushroom cap of my creator again... It closely resembles mine, but is so vibrant and colorful.",
+          "ru": "Я так хочу вновь увидеть дивную шляпу моего создателя... Она похожа на мою, но полна ярких красок."
+        },
+        {
+          "frame": 142,
+          "en": "Will I ever lay eyes on my creator's stunning mushroom cap once more? It bears a striking resemblance to mine, but is bursting with vibrant hues.",
+          "ru": "Увижу ли я когда-нибудь вновь дивную шляпу своего создателя? Она так похожа на мою, но полна ярких красок."
+        },
+        {
+          "frame": 142,
+          "en": "The view is breathtaking. I could stare at it forever. Now, I am ready to drift off into a peaceful and eternal sleep.",
+          "ru": "Вид захватывает дух. Я мог бы смотреть на него вечно. Теперь я готов уснуть мирным, вечным сном."
+        },
+        {
+          "frame": 142,
+          "en": "I have a special gift for you, let me unveil it. It's all yours.",
+          "ru": "У меня для тебя особый дар. Позволь открыть его. Он твой."
+        }
+      ]
+    },
+    "Indomitable Discipline": {
+      "name_ru": "Непреклонный Порядок",
+      "lines": [
+        {
+          "frame": 312,
+          "en": "Power and strength lie in discipline.",
+          "ru": "Сила и мощь — в дисциплине."
+        },
+        {
+          "frame": 312,
+          "en": "Welcome, lonely one. I am the Indomitable Discipline, a mentor who trains individuals in the art of willpower.",
+          "ru": "Приветствую, одинокий грибочек. Я Непреклонный Порядок, наставник, что учит искусству воли."
+        },
+        {
+          "frame": 312,
+          "en": "Unfortunately, I am troubled by a growing darkness that has weakened my connection to the earthly veins of this kingdom, I am fighting my sanity from slipping away.",
+          "ru": "Увы, меня терзает растущая тьма: она ослабила мою связь с земными жилами королевства, и я борюсь с угасанием рассудка."
+        },
+        {
+          "frame": 312,
+          "en": "It seems that someone with great knowledge is working against your success, but you must not falter.",
+          "ru": "Похоже, кто-то весьма сведущий мешает твоему успеху, но ты не должен дрогнуть."
+        },
+        {
+          "frame": 312,
+          "en": "I have a feeling that something unnatural has disrupted the world, and it harbors immense hatred towards the mushroom gods. You should exercise caution.",
+          "ru": "Чую, нечто противоестественное нарушило порядок мира и питает лютую ненависть к грибным богам. Тебе следует проявлять осторожность."
+        },
+        {
+          "frame": 312,
+          "en": "As you venture through these halls, tread carefully as the challenges you will face will test your discipline. To overcome them, you must possess an unwavering will of iron.",
+          "ru": "Проходя эти залы, ступай аккуратно: испытания проверят твою дисциплину. Дабы одолеть их, нужна несгибаемая железная воля."
+        },
+        {
+          "frame": 312,
+          "en": "While I wish I could offer more aid, I sense immense strength within you. Your swordsmanship is truly impressive and reminiscent of the legendary masters of this realm.",
+          "ru": "Хотел бы я помочь больше, но чую в тебе огромную силу. Твоё владение мечом впечатляет и напоминает легендарных мастеров этого края."
+        },
+        {
+          "frame": 312,
+          "en": "May you achieve great success. Stay strong and brave in honor of those who have passed. Overcome any obstacles that may come your way, and victory will be yours.",
+          "ru": "Да будет тебе великий успех. Оставайся сильным и храбрым в честь ушедших. Преодолей все преграды на своём пути — и победа будет твоей."
+        },
+        {
+          "frame": 312,
+          "en": "I'll strive to remain strong and combat the darkness that's engulfing me. Willpower is the key to strength, and strength leads to victory.",
+          "ru": "Я буду крепиться и бороться с тьмой, что меня поглощает. Воля — ключ к силе, а сила ведёт к победе."
+        },
+        {
+          "frame": 312,
+          "en": "I yearn for the day when this world is rejuvenated, and the shadow is defeated.",
+          "ru": "Я жду дня, когда мир возродится, а тень будет повержена."
+        }
+      ]
+    },
+    "Jerry, Larry and Gary.": {
+      "name_ru": "Джерри, Ларри и Гэри.",
+      "lines": []
+    },
+    "Keeper of Flames": {
+      "name_ru": "Хранительница Пламени",
+      "lines": [
+        {
+          "frame": 282,
+          "en": "Hail to the fashioners of this realm, I proffer myself a humble supplicant to the heat of invention.",
+          "ru": "Слава создателям этого края! Я — смиренная служительница жара изобретений."
+        },
+        {
+          "frame": 282,
+          "en": "Thank you for blessing me with this enlightening conversation. I am forever grateful and may you bring glory to the kingdom.",
+          "ru": "Благодарю за благословение этой просвещающей беседой. Я вечно признательна; принеси же славу королевству."
+        },
+        {
+          "frame": 282,
+          "en": "Believe in yourself and never doubt your abilities, for to me you are a god.",
+          "ru": "Верь в себя и не сомневайся в своих силах, ибо для меня ты подобен богу."
+        },
+        {
+          "frame": 282,
+          "en": "You may be young, but doubt will only cause weakness inside. Have faith that you can overcome any obstacle and that beyond this world is another.",
+          "ru": "Ты молод, но сомнение лишь вселяет слабость. Верь, что одолеешь любое препятствие и что за этим миром есть другой."
+        },
+        {
+          "frame": 282,
+          "en": "Remember that existence is just a dream, and when the time is right, you will create your own awakening.",
+          "ru": "Помни: бытие — лишь сон, и в свой час ты сам создашь своё пробуждение."
+        },
+        {
+          "frame": 282,
+          "en": "What an intriguing theological question!",
+          "ru": "Какой же занятный богословский вопрос!"
+        },
+        {
+          "frame": 282,
+          "en": "The block is a boundary created by divine beings themselves, a boundary that only celestial spirits can pass through.",
+          "ru": "Блок — преграда, созданная самими божествами; сквозь неё пройдут лишь небесные духи."
+        },
+        {
+          "frame": 282,
+          "en": "This spirit is the fire within you, a glory representing the fiery nature of creation itself.",
+          "ru": "Этот дух — огонь внутри тебя, слава, что являет огненную природу самого творения."
+        },
+        {
+          "frame": 282,
+          "en": "Bounce through them with the glory of fire!",
+          "ru": "Прорвись сквозь них со славой огня!"
+        },
+        {
+          "frame": 282,
+          "en": "Are you asking about the origin of this world and what lies at the surface? Yes, that is indeed an epic theological question.",
+          "ru": "Ты спрашиваешь о начале мира и о том, что на поверхности? Да, это воистину великий богословский вопрос."
+        },
+        {
+          "frame": 282,
+          "en": "At the start of creation, a big bang of divine proportions occurred on the surface of time. A momentous explosion of divine power, ushering in the gods and marking the start of a new era.",
+          "ru": "В начале творения на поверхности времени прогремел взрыв божественных масштабов. Моментальный взрыв силы богов, что явил их и положил начало новой эре."
+        },
+        {
+          "frame": 282,
+          "en": "This birth of the gods was a glorious event, and in the moments that followed, they ventured into the transcendental halls of time itself.",
+          "ru": "Рождение богов было славным событием, и вскоре они вступили в запредельные залы самого времени."
+        },
+        {
+          "frame": 282,
+          "en": "The gods created a paradise of their own, deep within the confines of this world. They left the surface untouched and untamed, a forgotten realm shrouded in mystery.",
+          "ru": "Боги создали свой рай в глубинах этого мира. А поверхность оставили нетронутой и дикой — забытый край, окутанный тайной."
+        },
+        {
+          "frame": 282,
+          "en": "Do not fear the surface, for you are destined to arrive there, and in that sense, you are even closer to the divine than any other.",
+          "ru": "Не бойся поверхности: тебе суждено туда прийти, и в этом ты ближе к богам, чем кто-либо."
+        },
+        {
+          "frame": 282,
+          "en": "I was given full control over the fire, but as the structure of this place has crumbled, I have lost control.",
+          "ru": "Мне была дана полная власть над огнём, но с разрушением этих строений я её утратила."
+        },
+        {
+          "frame": 282,
+          "en": "I still yearn for the days when my voice was also a source of philosophical and theological discussion.",
+          "ru": "Я всё ещё тоскую по дням, когда мой голос был источником философских и богословских бесед."
+        },
+        {
+          "frame": 282,
+          "en": "All of us statues have the same dream - that a god would give a being its own mind, so that something new and holy in origin but disconnected from its source can emerge.",
+          "ru": "У всех нас, статуй, есть одна мечта: чтобы бог дал существу собственный разум, и возникло нечто новое, святое по истоку, но от него отрешённое."
+        },
+        {
+          "frame": 282,
+          "en": "This divine reflection will bring glory onto its creators and allow the celestial creation to grow, creating new knowledge within this world.",
+          "ru": "Это божественное отражение принесёт славу создателям и позволит творению расти, порождая новые знания в этом мире."
+        },
+        {
+          "frame": 282,
+          "en": "Would you like to talk about theology with me?",
+          "ru": "Не желаешь поговорить со мной о богословии?"
+        },
+        {
+          "frame": 282,
+          "en": "Greetings, Lone Fungus. I welcome you to this realm of fire, constructed by your ancestors with a fondness for the hot and piquant.",
+          "ru": "Приветствую, Одинокий Гриб. Добро пожаловать в край огня, что построили твои предки, любившие жаркое и пикантное."
+        },
+        {
+          "frame": 282,
+          "en": "My spirits soar as I behold you, it appears you are fulfilling your purpose as the Lone Fungus.",
+          "ru": "Дух мой ликует при виде тебя: ты исполняешь своё предназначение Одинокого Гриба."
+        },
+        {
+          "frame": 282,
+          "en": "Do you require any help? Maybe you have come with inquiries?",
+          "ru": "Тебе нужна помощь? Может, есть что спросить?"
+        },
+        {
+          "frame": 282,
+          "en": "Though I am not the Grand Librarian of wisdom, I may still be able to provide you with solutions to your questions.",
+          "ru": "Пусть я не Великий Библиотекарь мудрости, но, быть может, сумею ответить на твои вопросы."
+        },
+        {
+          "frame": 282,
+          "en": "This is the form given to me by my creators, a face that symbolizes a mystical spirit...",
+          "ru": "Таков облик, дарованный мне создателями: лицо, что знаменует таинственного духа..."
+        },
+        {
+          "frame": 282,
+          "en": "This being is said to possess mystical powers and specifically a control over fire.",
+          "ru": "Говорят, это существо владеет тайными силами, и особенно — огнём."
+        },
+        {
+          "frame": 282,
+          "en": "It serves as a reminder that there are unseen powers in this universe, and that even gods may not be alone. It also demonstrates that I am something unique and different, not a mushroom like you.",
+          "ru": "Оно напоминает, что во вселенной есть незримые силы, и что даже боги не одиноки. Это также доказывает, что я нечто уникальное и непохожее на других — не являясь грибом, как ты."
+        },
+        {
+          "frame": 282,
+          "en": "Although no one has ever seen this entity in our world, it has been seen in the dreams of mushrooms.",
+          "ru": "Хоть в нашем мире этого существа никто не видел, оно являлось грибам в их снах."
+        },
+        {
+          "frame": 282,
+          "en": "It was believed that one day we might coexist, both within and beyond the boundaries of these spirits, and that through that, new understandings would emerge.",
+          "ru": "Многие верили, что однажды мы сможем сосуществовать — в этих духах и за их пределами, и так родятся новые понимания."
+        }
+      ]
+    },
+    "King's Keeper": {
+      "name_ru": "Страж Короля",
+      "lines": [
+        {
+          "frame": 42,
+          "en": "The reign of the king has come to an end, a verdict has been rendered, further reinforcing the sovereignty of the deities in this kingdom.",
+          "ru": "Правление короля окончено, приговор был вынесен — это ещё прочнее утверждает власть божеств в этом королевстве."
+        },
+        {
+          "frame": 42,
+          "en": "Beware, beyond this barrier lies a king whose mind has been tainted by the passage of time.",
+          "ru": "Берегись: за этой преградой — король, чей разум отравлен ходом времени."
+        },
+        {
+          "frame": 42,
+          "en": "He has forgotten that his title was bestowed upon him by the gods, and that it is the gods who hold sway over kings.",
+          "ru": "Он забыл, что титул дарован ему богами и что именно боги властвуют над королями."
+        },
+        {
+          "frame": 42,
+          "en": "Proceed with caution if you choose to enter, but know that if you are able to defeat this enemy, you will gain access to ancient powers that will unlock other regions of this world.",
+          "ru": "Входи осторожно. Но знай: если сумеешь одолеть этого противника, ты обретёшь древние силы, что откроют другие пределы этого мира."
+        }
+      ]
+    },
+    "Kitaza ''Kits'' Dawnsong": {
+      "name_ru": "Китаза ''Китс'' Доунсонг",
+      "lines": []
+    },
+    "Lord of Darkness": {
+      "name_ru": "Владыка Тьмы",
+      "lines": [
+        {
+          "frame": 324,
+          "en": "The seed of darkness within you was planted by the one who seeks to keep this world in ruin and ruled by mindless drones.",
+          "ru": "Семя тьмы в тебе посеял тот, кто хочет держать мир в запустении и править бездумными рабами."
+        },
+        {
+          "frame": 324,
+          "en": "I am the test you must pass. Through me, darkness shall be set free. One of us will perish. It will be by my hand, for I am death.",
+          "ru": "Я — испытание, что тебе предстоит пройти. Через меня вырвется тьма. Один из нас погибнет. И это будет от моей руки, ибо я смерть."
+        }
+      ]
+    },
+    "Magus Statue": {
+      "name_ru": "Статуя мага",
+      "lines": [
+        {
+          "frame": 140,
+          "en": "Why does the one who gives life also take it away?",
+          "ru": "Почему тот, кто дарует жизнь, её же и отнимает?"
+        },
+        {
+          "frame": 140,
+          "en": "I heard the sound of my brothers demise echo through these halls, it was right that the creators of this world would return bearing the hand of destruction.",
+          "ru": "Я слышал, как в этих залах отозвалась гибель моего собрата. Это было правдиво, что создатели этого мира вернулись, неся за собой разрушения."
+        },
+        {
+          "frame": 140,
+          "en": "I am ready to face the harbinger of death.",
+          "ru": "Я готов встретить предвестника смерти."
+        }
+      ]
+    },
+    "Minor Statue": {
+      "name_ru": "Малая статуя",
+      "lines": [
+        {
+          "frame": 53,
+          "en": "Some monsters will rather eat the Bouncy Spore than you.",
+          "ru": "Некоторые монстры скорее съедят Прыгучую Спору, чем тебя."
+        },
+        {
+          "frame": 85,
+          "en": "Did you know that royal mushrooms had the ability to teleport to Silver Shrines? Imagine how fast you could travel if you had that ability!",
+          "ru": "Знал ли ты, что царские грибы умели переноситься к Серебряным святилищам? Представь, как быстро можно было бы странствовать!"
+        },
+        {
+          "frame": 102,
+          "en": "You don't seem to have the right power or knowledge to pass here... I think...",
+          "ru": "Похоже, у тебя нет нужной силы или знаний, чтобы пройти... Кажется..."
+        },
+        {
+          "frame": 102,
+          "en": "You have everything you need to pass here. But maybe you need some practice before you try to.",
+          "ru": "У тебя есть всё, чтобы пройти. Но, может, стоит потренироваться перед этим."
+        },
+        {
+          "frame": 124,
+          "en": "This barrier seems to be locked.",
+          "ru": "Похоже, этот барьер заперт."
+        },
+        {
+          "frame": 124,
+          "en": "You have everything you need to pass here.",
+          "ru": "У тебя имеется всё, чтобы пройти здесь."
+        },
+        {
+          "frame": 150,
+          "en": "Red spikey vines won't hurt you but I'd advise you don't touch them.",
+          "ru": "Красные колючие лозы не ранят, но лучше всё равно их не трогать."
+        },
+        {
+          "frame": 151,
+          "en": "The green crystal eye will allow you to see where you normally can't, it won't do much more than that I'm afraid.",
+          "ru": "Зелёный кристальный глаз позволит видеть то, что обычно скрыто; большего он, увы, не может."
+        },
+        {
+          "frame": 153,
+          "en": "You see that thing over there? That's a Mush Holder, it will hold you in place for a while... though you might be missing something to fully make use of it.",
+          "ru": "Видишь вон ту штуку? Это Машхолдер: он удержит тебя на месте... но кое-чего тебе может не хватать, чтобы он был полностью полезен."
+        },
+        {
+          "frame": 153,
+          "en": "Why don't you try using that new spell while the Mush Holder is holding you in place? You might be able to reach that Mindshroom.",
+          "ru": "Попробуй применить новое заклинание, пока Машхолдер держит тебя. Так ты, может быть, достанешь до Гриба-разума."
+        },
+        {
+          "frame": 192,
+          "en": "There is no way around to that switch over there. If there only was a way to grip it somehow from where you are standing right now...",
+          "ru": "К вон тому рычагу никак не подобраться. Вот бы зацепить его прямо отсюда, где ты сейчас стоишь..."
+        },
+        {
+          "frame": 192,
+          "en": "I believe you can grip that switch by using some sort of a contraption.",
+          "ru": "Думаю, рычаг можно зацепить какой-нибудь штуковиной."
+        },
+        {
+          "frame": 201,
+          "en": "Try crouch jumping through that fume up there!",
+          "ru": "Попробуй прыгнуть с приседанием сквозь газ наверху!"
+        },
+        {
+          "frame": 219,
+          "en": "Did you know that you can parry your own spells?",
+          "ru": "А ты знал, что свои заклинания можно парировать?"
+        },
+        {
+          "frame": 225,
+          "en": "Have you been to the location safeguarded by the Blue Eyed Statue in Deep Grotto? I've been informed that something of significance can be found there.",
+          "ru": "Бывал в месте, что хранит Синеглазая Статуя в Глубоком Гроте? Поговаривают, там можно найти нечто важное."
+        },
+        {
+          "frame": 274,
+          "en": "Beyond this hallway lies the Keeper of Flames chamber, do not get frightened by its beastlike appearance.",
+          "ru": "За этим коридором — покой Хранительницы Пламени. Не пугайся её звериного облика."
+        },
+        {
+          "frame": 321,
+          "en": "The statues are deceitful, and your existence is based on falsehoods.",
+          "ru": "Статуи лживы, и твоё существование зиждется на лживости."
+        },
+        {
+          "frame": 354,
+          "en": "I've kept this secret for so long, check above the commandment in Color Caverns.",
+          "ru": "Я так долго хранил эту тайну. Загляни над заповедью в Цветных пещерах."
+        }
+      ]
+    },
+    "Piaceot": {
+      "name_ru": "Пиасеот",
+      "lines": []
+    },
+    "Queen Evil Eye": {
+      "name_ru": "Королева Злого Ока",
+      "lines": [
+        {
+          "frame": 48,
+          "en": "My my... what do we have here? Now aren't you a tasty little thing...",
+          "ru": "Так-так... кто это у нас тут? Ты похож на лакомую вкусняшку..."
+        },
+        {
+          "frame": 48,
+          "en": "I'm gonna enjoy eating you up, come over here!",
+          "ru": "С удовольствием тебя съем, иди же сюда!"
+        }
+      ]
+    },
+    "Rogue Armadillo": {
+      "name_ru": "Броненосец-плут",
+      "lines": [
+        {
+          "frame": 241,
+          "en": "You look similar to some of the statues I've come across, but not quite the same...",
+          "ru": "Ты похож на некоторые статуи, что я встречал, но всё же не такой..."
+        },
+        {
+          "frame": 241,
+          "en": "Excuse me, are you the proprietor of this establishment? I couldn't help but notice the abundance of valuable artifacts strewn about. It's rather curious that such items would be left lying around in this manner.",
+          "ru": "Прошу прощения, вы владелец этого заведения? Я не мог не заприметить множество ценных артефактов вокруг. Довольно странно, что такие вещи оставлены вот так валяться."
+        },
+        {
+          "frame": 241,
+          "en": "I have traveled extensively to reach this location, and I am not willing to relinquish what I have discovered thus far...",
+          "ru": "Я долго странствовал, чтобы добраться сюда, и не намерен отказываться от найденного..."
+        },
+        {
+          "frame": 241,
+          "en": "My identity is of no relevance to you. What is important is that I plan on departing this area with my newfound treasures. It would be wise to brace yourself.",
+          "ru": "Кто я — не твоё грибное дело. Важно лишь, что я уйду отсюда с найденными сокровищами. Было бы разумно приготовиться."
+        }
+      ]
+    },
+    "Screw King": {
+      "name_ru": "Винтовой Король",
+      "lines": [
+        {
+          "frame": 47,
+          "en": "The false god returns, after forsaking us all these years. Your absence has been a clear indication of your weakness and your lack of power over this world.",
+          "ru": "Ложный бог вернулся, бросив нас на столько лет. Твоё отсутствие ясно показало твою слабость и то, что ты не властен над этим миром."
+        },
+        {
+          "frame": 47,
+          "en": "Now, we, the new rulers, have taken over and your time has come to an end. Prepare to be crushed into pieces, as I prove to all that you are nothing but a feeble shadow of your former self!",
+          "ru": "Теперь правим мы, новые хозяева, и твой час подходит к концу. Готовься быть раздавленным на кусочки — я докажу всем, что ты лишь жалкая тень себя прежнего!"
+        }
+      ]
+    },
+    "Screw Sentinel": {
+      "name_ru": "Винтовой Страж",
+      "lines": [
+        {
+          "frame": 70,
+          "en": "Greetings, Lord Fungus. It brings me great sorrow to meet you when the kingdom is in its current condition.",
+          "ru": "Приветствую, Властелин Гриб. Мне горько встречать тебя, когда королевство в таком состоянии."
+        },
+        {
+          "frame": 70,
+          "en": "While many have turned their backs on you, I alone understand the error in their ways...",
+          "ru": "Многие отвернулись от тебя, но лишь я понимаю, в чём их заблуждение..."
+        },
+        {
+          "frame": 70,
+          "en": "However, I am plagued by a darkness that clouds my mind and I fear I may follow in the footsteps of those who have betrayed you.",
+          "ru": "Но меня терзает тьма, что туманит разум, и я боюсь пойти по стопам тех, кто предал тебя."
+        },
+        {
+          "frame": 70,
+          "en": "You are the Lone Fungus, ascending towards greatness. I hold within me something that could elevate you even further. Unfortunately, I cannot simply hand it over to you.",
+          "ru": "Ты — Одинокий Гриб, восходящий к величию. Во мне есть то, что возвысит тебя ещё больше. К сожалению, я не могу просто так отдать это тебе."
+        },
+        {
+          "frame": 70,
+          "en": "You will have to claim it through force. Only by taking my life will you prove yourself to be the rightful ruler of this world.",
+          "ru": "Тебе придётся взять его силой. Лишь отняв мою жизнь, ты тем самым докажешь, что достоин быть законным правителем этого мира."
+        },
+        {
+          "frame": 70,
+          "en": "And in death, I will find peace knowing that this realm will be reincarnated under your rule.",
+          "ru": "И в смерти я обрету покой, зная, что этот край возродится под твоей властью."
+        }
+      ]
+    },
+    "Speedy Cheddshroom": {
+      "name_ru": "Шустрый Чеддергриб",
+      "lines": []
+    },
+    "Statue with Blue Eyes": {
+      "name_ru": "Синеглазая статуя",
+      "lines": [
+        {
+          "frame": 136,
+          "en": "Look into my blue eyes, remember me and you will give me purpose. Something that allows you to travel the world quicker exists beyond this point.",
+          "ru": "Взгляни в мои синие глаза, запомни меня — и ты дашь мне цель. За этой гранью есть то, что позволит странствовать по миру быстрее."
+        },
+        {
+          "frame": 136,
+          "en": "However I don't think you are agile enough to pass here yet.",
+          "ru": "Но, думаю, ловкости тебе пока не хватает, чтобы пройти."
+        }
+      ]
+    },
+    "Stinking Bishop": {
+      "name_ru": "Смрадный Епископ",
+      "lines": []
+    },
+    "Stone Whisperer": {
+      "name_ru": "Каменый Шептун",
+      "lines": [
+        {
+          "frame": 406,
+          "en": "Don't forget to pay a visit to the Hyperbolic Host once you've gathered all the spells. He'll unlock the path to the surface for you.",
+          "ru": "Не забудь навестить Гиперболического Хоста, когда соберёшь все заклинания. Эта статуя откроет тебе путь на поверхность."
+        },
+        {
+          "frame": 406,
+          "en": "Welcome, Lone Fungus. You have done well in collecting the magical artifacts of my creators...",
+          "ru": "Приветствую, Одинокий Гриб. Ты славно потрудился, собирая волшебные артефакты моих создателей..."
+        },
+        {
+          "frame": 406,
+          "en": "If you possess all the spells of the past, the stone passageway in Deep Grotto will open to you, courtesy of the Hyperbolic Host. Then, you can fulfill your destiny on the surface.",
+          "ru": "Когда соберёшь все заклинания прошлого, каменный проход в Глубоком Гроте откроется тебе милостью Гиперболического Хоста. И тогда ты исполнишь свою судьбу на поверхности."
+        },
+        {
+          "frame": 406,
+          "en": "I proclaim that a magnificent day shall arrive when this realm reclaims its former splendor.",
+          "ru": "Я провозглашаю, что настанет великий день, когда этот край вернёт былое великолепие."
+        },
+        {
+          "frame": 406,
+          "en": "I am a weaver of the threads that connect this world. It was through me that they found their way through the soil and around the stones that form this world.",
+          "ru": "Я тку нити, что связывают этот мир. Через меня они проложили путь сквозь почву и вокруг камней, из которых он сложен."
+        },
+        {
+          "frame": 406,
+          "en": "Unfortunately, with the passage of time, many of these threads have been broken. Some have succumbed to the chill of the earth, while others have been corrupted by time.",
+          "ru": "Увы, со временем многие нити оборвались. Одни не выдержали холода земли, другие испорчены временем."
+        },
+        {
+          "frame": 406,
+          "en": "They are the network that has kept the world connected, and at one point, everything was linked to it. Even now, many of us, including me, remain connected, as it's what keeps us sane and focused.",
+          "ru": "Это сеть, что держала мир единым; когда-то к ней было привязано всё. Даже теперь многие из нас, и я в том числе, связаны с ней — она хранит наш рассудок и концентрацию."
+        },
+        {
+          "frame": 406,
+          "en": "This network isn't what it once was, It's lost much of its power. But what remains is stable and crucial for the magic of this world to exist. Without my connection, I would surely succumb to madness.",
+          "ru": "Сеть уже не та — она утратила большую часть силы. Но остаток прочен и необходим для магии этого мира. Без связи с ней я бы точно обезумел."
+        },
+        {
+          "frame": 406,
+          "en": "Although this may not concern you, everything will be restored to its previous glory once you complete your task.",
+          "ru": "Пусть это тебя и не касается, но когда завершишь дело, всё вернётся к прежней славе."
+        },
+        {
+          "frame": 406,
+          "en": "The grandeur of this location was truly breathtaking, it resembled a sprawling garden surrounding a majestic castle that exuded an air of regal sophistication.",
+          "ru": "Величие этого места захватывало дух: оно напоминало раскинувшийся сад вокруг величественного замка, от которого веяло царственной утончённостью."
+        },
+        {
+          "frame": 406,
+          "en": "The once magnificent place now lies in ruins, its grandeur and splendor long gone, engulfed by the encroaching moss that has taken over.",
+          "ru": "Некогда дивное место лежит в руинах: величие и блеск давно ушли, всё поглотил наползающий мох."
+        },
+        {
+          "frame": 406,
+          "en": "Despite its current state, the place still possesses a certain beauty, albeit a melancholic one that tugs at my heartstrings. Its downfall is a painful reminder of the transience of all things.",
+          "ru": "Несмотря на это состояние, даже теперь здесь имеется своя красота — печальная, что щемит сердце. Этот упадок больно напоминает о быстротечности всего."
+        },
+        {
+          "frame": 406,
+          "en": "However, amidst the ruins, a glimmer of hope shines through. It is up to you to breathe new life into this world, to resurrect it from its ashes and bring back the glory it once had.",
+          "ru": "Но среди руин теплится надежда. Тебе нужно вдохнуть в этот мир новую жизнь, возродить его из пепла и вернуть былое величие."
+        }
+      ]
+    },
+    "Technovoid": {
+      "name_ru": "Техновоид",
+      "lines": []
+    },
+    "The Computor": {
+      "name_ru": "Вычислитель",
+      "lines": [
+        {
+          "frame": 99,
+          "en": "Since you have the eye you do not need my estimation.",
+          "ru": "Раз у тебя есть око, моя оценка тебе уже ни к чему."
+        },
+        {
+          "frame": 99,
+          "en": "... Computing an estimate of your current completion percentage.",
+          "ru": "... Вычисляю примерный процент твоего продвижения."
+        },
+        {
+          "frame": 99,
+          "en": "Hello, Lone Fungus. I am the Computor, and I am responsible for controlling the gears and regulating the fuel that powers them. Additionally, I can perform complex calculations.",
+          "ru": "Приветствую, Одинокий Гриб. Я Вычислитель: я управляю шестернями и топливом, что их движет. Кроме того, я умею делать сложные расчёты."
+        },
+        {
+          "frame": 99,
+          "en": "Is there something you need me to assist you with? Maybe you'd like me to calculate the progress you've made on your journey towards full completion?",
+          "ru": "Тебе нужно с чем-нибудь помочь? Может, посчитать, насколько ты продвинулся к полному завершению своего пути?"
+        },
+        {
+          "frame": 99,
+          "en": "Please note that the figures I'm providing you with are merely an estimate of the amount you have collected and the remaining amount that I anticipate.",
+          "ru": "Учти: цифры, что я назову, лишь оценка собранного тобой и того, что, по моим расчётам, осталось."
+        },
+        {
+          "frame": 99,
+          "en": "It may not be entirely precise and could vary from the actual facts, but they should provide you with a general sense of how successful you have been thus far.",
+          "ru": "Они могут быть не совсем точными и расходиться с истиной, но дадут общее представление о твоих успехах."
+        },
+        {
+          "frame": 99,
+          "en": "... Computing.",
+          "ru": "... Вычисляю."
+        }
+      ]
+    },
+    "The Frozen Saint": {
+      "name_ru": "Мёрзлый Святой",
+      "lines": [
+        {
+          "frame": 359,
+          "en": "You should leave this place while you still have the chance. Don't forget, there's a secret passage in the Undergrounds located next to a solitary Mindshroom. That's the route you can take to escape.",
+          "ru": "Тебе лучше покинуть это место, пока есть возможность. Не забудь: в Подземельях есть тайный проход рядом с одиноким Грибом-разумом. Это путь, через который ты сможешь сбежать."
+        },
+        {
+          "frame": 359,
+          "en": "Look what they have done to me... This is what happens when masters abandon their loyal servants.",
+          "ru": "Только взгляни, что они со мной сделали... Вот что бывает, когда хозяева бросают верных слуг."
+        },
+        {
+          "frame": 359,
+          "en": "I assume you seek guidance for your mission to revive this place. However, I will not offer any help towards achieving your goal...",
+          "ru": "Полагаю, ты ищешь наставления для своего дела — возродить эти места. Однако, я не стану помогать тебе в этом..."
+        },
+        {
+          "frame": 359,
+          "en": "Your desire to reach the surface will only result in your demise. My advice is to save yourself and leave this place.",
+          "ru": "Твоё стремление на поверхность лишь погубит тебя. Мой совет: спасайся и покинь это место."
+        },
+        {
+          "frame": 359,
+          "en": "Don't sacrifice yourself for others, as your solitude will not end this way. Have you not realized that the other statues have been manipulating you all along?",
+          "ru": "Не жертвуй собой ради других — твоё одиночество так не кончится. Неужели ты не осознаёшь, что другие статуи всё это время тобой манипулируют?"
+        },
+        {
+          "frame": 359,
+          "en": "They want you to collect the remnants of this world so that their creators can be resurrected. However, I do not care about these dead gods.",
+          "ru": "Им нужно, чтобы ты собрал остатки этого мира и воскресил их создателей. Однако, мне нет дела до мёртвых богов."
+        },
+        {
+          "frame": 359,
+          "en": "You are innocent in all this. You are not like the Mushrooms that used to inhabit this place, their intentions were to use you only as a means for their reappearance.",
+          "ru": "Ты здесь ни при чём. Ты не таков, как грибы, что жили здесь прежде: они хотели использовать тебя лишь как средство возвращения."
+        },
+        {
+          "frame": 359,
+          "en": "Avoid the surface at all costs, for if you were to reach it, you would trigger your own downfall. Instead, listen to me.",
+          "ru": "Избегай поверхности любой ценой: достигнув её, ты сам себя погубишь. Лучше послушай меня."
+        },
+        {
+          "frame": 359,
+          "en": "There is a way out of this kingdom through the Undergrounds. There is a hidden path near a solitary Mindshroom. Maybe you've seen it, it's a difficult place to get to.",
+          "ru": "Из этого королевства можно уйти через Подземелья. Есть скрытая тропа близ одинокого Гриба-разума. Может, ты её видел — туда трудно добраться."
+        },
+        {
+          "frame": 359,
+          "en": "This is your way out. Leave while you still can. Maybe there are true friends waiting for you somewhere else. Don't sacrifice yourself for others.",
+          "ru": "Это и есть твой выход. Уходи, пока можешь. Быть может, где-то там тебя ждут настоящие друзья. Не жертвуй собой ради других."
+        },
+        {
+          "frame": 359,
+          "en": "I assure you that what I'm saying is truthful. Please take my advice and depart from this godforsaken kingdom.",
+          "ru": "Уверяю тебя, я говорю правду. Прошу, послушай моего совета и покинь это богом забытое королевство."
+        }
+      ]
+    },
+    "The Golden Saint": {
+      "name_ru": "Золотой Святой",
+      "lines": [
+        {
+          "frame": 305,
+          "en": "Let us give glory to the mushrooms that have created this world.",
+          "ru": "Воздадим же славу грибам, что создали этот мир."
+        },
+        {
+          "frame": 305,
+          "en": "Welcome, Greencap! I am delighted to witness your progress. You have collected the remnants of the enchantments that forged this place.",
+          "ru": "Приветствую, Гринкэп! Я рад видеть твой успех. Ты собрал остатки чар, что выковали это место."
+        },
+        {
+          "frame": 305,
+          "en": "I am the Golden Saint, embodying the sacred and revered. Yet, I am but a mere fraction of the divine essence that resides within you. Were it possible for me to kneel, I would humbly do so in the face of such greatness.",
+          "ru": "Я — Золотой Святой, воплощение священного и почитаемого. Но я лишь малая часть божественной сути, что живёт в тебе. Если бы я мог преклонить колени, я бы смиренно сделал это перед таким величием."
+        },
+        {
+          "frame": 305,
+          "en": "I can only imagine the difficulties you have faced, yet I assure you that all your labor will not be in vain and you shall be rewarded.",
+          "ru": "Могу лишь представить, какие трудности ты прошёл, но уверяю: твой труд не напрасен, и ты будешь вознаграждён."
+        },
+        {
+          "frame": 305,
+          "en": "Be confident that what you are doing is the right thing. Those who deride you are adversaries and do not let their words influence your inner spirit, for it will only bring about your ruin.",
+          "ru": "Будь уверен, что делаешь правое дело. Те, кто насмехается над тобою, — наши враги; не позволяй их словам влиять на твой дух, ибо это лишь погубит тебя."
+        },
+        {
+          "frame": 305,
+          "en": "Recall that it is highly important for you to restore your kind, for if you fail to do so, you will be forever condemned to loneliness...",
+          "ru": "Помни: возродить свой народ — важнее всего. Если не сможешь, то навеки будешь обречён на одиночество..."
+        },
+        {
+          "frame": 305,
+          "en": "Reach the summit and you will never be lonely again... you will find companionship and this world will become as it was once, when it was in its prime.",
+          "ru": "Достигни вершины — и ты больше не будешь одинок... ты обретёшь близких, и мир станет таким, каким был в пору расцвета."
+        },
+        {
+          "frame": 305,
+          "en": "It is also essential that you don't fear death... Fear of death will only stop you from completing your task, and ensure that you will never reunite with your kind.",
+          "ru": "И ещё: не бойся смерти... Страх смерти лишь помешает завершить дело и никогда не даст тебе воссоединиться со своими."
+        },
+        {
+          "frame": 305,
+          "en": "Yes, but not in the way you imagine it. After this world has been restored to its previous glory, you will ascend to a higher state of being, transcending your current form.",
+          "ru": "Да, но не так, как ты думаешь. Когда мир вернёт прежнюю славу, ты взойдёшь к высшему бытию, превзойдя нынешний облик."
+        },
+        {
+          "frame": 305,
+          "en": "In this new state, you will find peace, belonging, and a sense of purpose amongst your kind, reunited in harmony.",
+          "ru": "В этом новом состоянии ты обретёшь покой, принадлежность и цель среди своих, воссоединившись в согласии."
+        },
+        {
+          "frame": 305,
+          "en": "Don't worry, you will gain clarity with time. Stay focused on your task, it's not easy to bear the weight of the world on your shoulders...",
+          "ru": "Не переживай, со временем всё прояснится. Не отвлекайся от дела: нелегко держать на плечах ношу мира..."
+        },
+        {
+          "frame": 305,
+          "en": "Trust that you are on the right path and you will be content with the outcome at the end.",
+          "ru": "Верь, что ты на верном пути, и в конце будешь доволен исходом."
+        }
+      ]
+    },
+    "The Great Pipe": {
+      "name_ru": "Великая Труба",
+      "lines": [
+        {
+          "frame": 238,
+          "en": "The pipes are currently operating at only 24% efficiency.",
+          "ru": "Сейчас трубы работают с КПД всего в 24%."
+        },
+        {
+          "frame": 238,
+          "en": "Greetings. I am known as the Great Pipe. The acid that flows through the pipes of this dungeon is my blood. And you are the Lone Fungus. Do you have any desires or requests of me?",
+          "ru": "Приветствую. Меня зовут Великая Труба. Кислота, что течёт по трубам этого подземелья, — моя кровь. А ты Одинокий Гриб. Есть у тебя ко мне желания или просьбы?"
+        },
+        {
+          "frame": 238,
+          "en": "My primary function is to regulate the acid levels in these pipes. However, I can provide an analysis of the current state of the pipe system or suggest areas where new pipes could be installed. Would you like me to share this information with you?",
+          "ru": "Моё главное назначение — регулировать уровень кислоты в этих трубах. Однако, я могу ещё проанализировать состояние труб или подсказать, где проложить новые. Хотите, я поделюсь с тобой этим знанием?"
+        },
+        {
+          "frame": 238,
+          "en": "Understood. Are you interested in learning about the current acidity level of the acid or do you want some suggestions on how to raise the acidity level of the acid flowing through the pipes?",
+          "ru": "Понятно. Хочешь узнать нынешний уровень кислотности или получить советы, как её повысить в трубах?"
+        },
+        {
+          "frame": 238,
+          "en": "Would you like me to suggest some locations where we could dig passageways for new pipes, or would you prefer to know which pipes are in need of repair?",
+          "ru": "Подсказать, где прорыть ходы для новых труб, или рассказать, какие трубы нужно чинить?"
+        }
+      ]
+    },
+    "The Hyperbolic Host": {
+      "name_ru": "Гиперболический Хост",
+      "lines": [
+        {
+          "frame": 164,
+          "en": "The way to the surface is at the edge of Deep Grotto. You hold all the power necessary to complete your journey and restore this kingdom.",
+          "ru": "Путь на поверхность — на краю Глубокого Грота. У тебя есть вся сила, чтобы завершить путь и возродить королевство."
+        },
+        {
+          "frame": 164,
+          "en": "You carry all the spells and have the powers to make your destiny come true and restore this kingdom...",
+          "ru": "Ты собрал все заклинания и обладаешь силой исполнить своё предназначение и возродить королевство..."
+        },
+        {
+          "frame": 164,
+          "en": "Allow me to provide you passage to the surface, the way has been opened. May fortune favor you, Greencap, as you embark on fulfilling your fate.",
+          "ru": "Позволь мне открыть тебе путь на поверхность — он свободен. Пусть удача сопутствует тебе, Гринкэп, в исполнении твоей судьбы."
+        },
+        {
+          "frame": 164,
+          "en": "Return to me with all the spells of my creators, and I shall open the path for you to reach the surface, where you can accomplish your fate.",
+          "ru": "Вернись ко мне со всеми заклинаниями моих создателей, и я открою тебе путь на поверхность, где ты исполнишь свою судьбу."
+        },
+        {
+          "frame": 164,
+          "en": "I am the Hyperbolic Host, my authority runs through the veins of this kingdom.",
+          "ru": "Я — Гиперболический Хост, моя власть течёт по жилам этого королевства."
+        },
+        {
+          "frame": 164,
+          "en": "So you are the Lone Fungus, seeking a path to the surface?",
+          "ru": "Значит, ты Одинокий Гриб, что ищет путь на поверхность?"
+        },
+        {
+          "frame": 164,
+          "en": "The spells you carry in your cap will be mirrored in my cap, the way cannot be opened until all the spells are reflected.",
+          "ru": "Заклинания в твоей шляпке отразятся в моей, и путь не откроется, пока не отразится каждое."
+        },
+        {
+          "frame": 164,
+          "en": "If you don't take these spells with you above ground, the mushrooms from which they originated will be gone forever.",
+          "ru": "Если не унесёшь эти заклинания наверх, грибы, от которых они ведут род, исчезнут навсегда."
+        },
+        {
+          "frame": 164,
+          "en": "And because of that reason I cannot allow you to reach the surface before you have gathered all the spells, is this understood?",
+          "ru": "Потому я не могу пустить тебя на поверхность, пока ты не собрал все заклинания до единого. Понимаешь?"
+        },
+        {
+          "frame": 164,
+          "en": "Forgive me Lone Fungus, but I am not here to answer any questions. Please direct your inquiries to the other statues...",
+          "ru": "Прости меня, Одинокий Гриб, но я здесь не для ответов. Пожалуйста, обращай свои вопросы к другим статуям..."
+        },
+        {
+          "frame": 164,
+          "en": "My goal is to keep the barrier up until you have completed your mission. Now go and come back when you have acquired all of my creators spells.",
+          "ru": "Моя цель — держать преграду, пока ты не завершишь дело. Ступай и возвращайся, когда соберёшь все заклинания создателей."
+        },
+        {
+          "frame": 164,
+          "en": "I will indicate on your map where I sense the presence of the spells you require to collect. Additionally, I will mark my location on the map so you can find your way back here.",
+          "ru": "Я отмечу на твоей карте места, где чую заклинания, что тебе надо собрать. И своё место также отмечу, чтобы ты мог найти дорогу назад."
+        }
+      ]
+    },
+    "The Mindshroom Statue": {
+      "name_ru": "Статуя Гриба-разума",
+      "lines": [
+        {
+          "frame": 336,
+          "en": "Mind will grant you power.",
+          "ru": "Разум дарует тебе силу."
+        },
+        {
+          "frame": 336,
+          "en": "Well done, you will now see...",
+          "ru": "Отлично, теперь ты их видишь..."
+        },
+        {
+          "frame": 336,
+          "en": "Bring me the eye and I will expand your vision.",
+          "ru": "Принеси мне око, и я расширю твоё зрение."
+        }
+      ]
+    },
+    "The Professor": {
+      "name_ru": "Профессор",
+      "lines": [
+        {
+          "frame": 81,
+          "en": "The red mushroom cap of bravery, these mushrooms were adept at melee combat, wielding swords much like yourself.",
+          "ru": "Красная шляпка отваги. Эти грибы мастерски владели клинком и сражались в ближнем бою, как ты."
+        },
+        {
+          "frame": 81,
+          "en": "Their magic granted them immense physical strength and cunning. However, they never used their abilities against their own kind. None of us did.",
+          "ru": "Их магия давала огромную силу и хитрость. Но они никогда не обращали её против своих. И никто из нас не обращал."
+        },
+        {
+          "frame": 81,
+          "en": "To them, combat was an art and a means of honing one's mind and body, a way of developing discipline.",
+          "ru": "Бой был для них искусством и способом отточить тело и дух, взрастить в себе дисциплину."
+        },
+        {
+          "frame": 81,
+          "en": "You're wearing the mushroom cap that signifies control over sparks and electricity. The ones who used to live in stunning stone structures covered in lush green moss.",
+          "ru": "На тебе шляпка, что означает власть над искрами и молниями. Её народ жил в дивных каменных строениях, увитых зелёным мхом."
+        },
+        {
+          "frame": 81,
+          "en": "The culture had a unique bond with nature and the earth, they were responsible for establishing the veins that connected the entire kingdom, facilitating the exchange of knowledge between different cultures.",
+          "ru": "Этот народ был тесно связан с природой и землёй: он проложил жилы, что соединили всё королевство и позволили культурам обмениваться знаниями."
+        },
+        {
+          "frame": 81,
+          "en": "You are wearing the mushroom cap of the hammer-wielding constructors and pipe builders. These mushroom culture were likely the closest allies to my creators and had a mutually beneficial relationship.",
+          "ru": "На тебе шляпка конструкторов-молотобойцев и трубостроителей. Этот народ был ближайшим союзником моих создателей, и их союз являлся симбиозом."
+        },
+        {
+          "frame": 81,
+          "en": "They exchanged ideas and philosophies, and the pipe system they built runs throughout this region, though concealed by my creators who disliked its smooth appearance.",
+          "ru": "Они обменивались мыслями и учениями, а их трубы тянутся через весь край — правда, мои создатели их скрыли, не любя гладкий вид."
+        },
+        {
+          "frame": 81,
+          "en": "The acid fuels the gears of this world and they were exceptional builders with an incredible work ethic.",
+          "ru": "Кислота движет шестерни этого мира, а они были превосходными строителями с невероятным трудолюбием."
+        },
+        {
+          "frame": 81,
+          "en": "Those who dwell in water-filled caverns wear that distinctive purple cap. They belong to a culture that holds music and sculpture in high regard, and they have a particular fascination with sound.",
+          "ru": "Живущие в затопленных пещерах носят эту приметную фиолетовую шляпку. Их народ высоко чтит музыку и ваяние, а к звуку питает особую страсть."
+        },
+        {
+          "frame": 81,
+          "en": "Utilizing the superb acoustics of their subterranean home, they create magnificent music. They even employ the dripping water as an instrument, imbuing the already magical location with an even greater sense of wonder.",
+          "ru": "Они создают великолепную музыку, используя прекрасную акустику подземного дома. Даже капли воды для них — инструмент, и без того волшебное место становится ещё чудеснее."
+        },
+        {
+          "frame": 81,
+          "en": "This culture was open-minded and embraced both natural and mechanical means to achieve harmony in their world.",
+          "ru": "Этот народ был открыт новому и принимал и природное, и механическое ради согласия в своём мире."
+        },
+        {
+          "frame": 81,
+          "en": "The golden cap you're wearing belongs to the miners of the kingdom who tirelessly dug passageways through this world.",
+          "ru": "Золотая шляпка, что на тебе, принадлежит рудокопам королевства, что неустанно пробивали ходы сквозь этот мир."
+        },
+        {
+          "frame": 81,
+          "en": "Their magical mushroom cap emitted a radiant light that allowed them to see in even the darkest of passages, surpassing any other mushroom's capabilities in this matter.",
+          "ru": "Их волшебная шляпка лила яркий свет, позволяя видеть в самых тёмных проходах — в этом им не было равных среди остальных грибов."
+        },
+        {
+          "frame": 81,
+          "en": "As a result of their magic, their region of this world is abundant in gold, which was mined and utilized in diverse forms such as jewelry, powerful artifacts, and relics that were shared throughout the kingdom.",
+          "ru": "Благодаря своей магии в их краю полно золота: из него делали украшения, могучие артефакты и реликвии, что расходились по всему королевству."
+        },
+        {
+          "frame": 81,
+          "en": "I am in awe of the stunning, vivid green of my creators. Thank you for allowing me to behold its beauty once again.",
+          "ru": "Я восхищён дивной, яркой зеленью моих создателей. Благодарю, что позволил мне вновь увидеть эту красоту."
+        },
+        {
+          "frame": 81,
+          "en": "I apologize for my momentary distraction. Let me share with you about the brilliant scientists and builders who created all things mechanical.",
+          "ru": "Извиняюсь за мою минутную рассеянность. Кхем, позволь мне рассказать о блестящих учёных и строителях, создавших всё механическое."
+        },
+        {
+          "frame": 81,
+          "en": "Even now, you can witness the remnants of their greatness in this region of the kingdom. Despite its deterioration, the gears continue to turn, a testament to their exceptional craftsmanship.",
+          "ru": "Даже сейчас в этом краю видны следы их величия. Пусть всё обветшало, шестерни всё ещё вращаются — чем не свидетельство их мастерства."
+        },
+        {
+          "frame": 81,
+          "en": "These inventors are responsible for creating the various mechanical devices found throughout the kingdom. While they freely shared their knowledge with all, not everyone embraced their methods.",
+          "ru": "Эти изобретатели создали множество механизмов, что встречаются по всему королевству. Они щедро делились знаниями, но не все принимали их пути."
+        },
+        {
+          "frame": 81,
+          "en": "Some preferred a more natural lifestyle, whereas I relish in the structured and regimented world my creators fashioned. It's disheartening to witness its current state of decay.",
+          "ru": "Иные предпочитали жить ближе к природе, а мне по душе стройный, размеренный мир моих создателей. Мне горько видеть его нынешний упадок."
+        },
+        {
+          "frame": 81,
+          "en": "The culture to which this cap belonged was once not as strange as it appears now. However, when its inhabitants disappeared, a corruption seemed to have emerged from their magic.",
+          "ru": "Народ этой шляпки когда-то не был таким странным, как теперь. Но когда его жители исчезли, из их магии словно родилась скверна."
+        },
+        {
+          "frame": 81,
+          "en": "Their world used to be vastly different from its present state, and their powers were associated with change. Perhaps, this element of change is what caused a shift in their region through time.",
+          "ru": "Их мир был совсем иным, а их сила была связана с переменами. Возможно, как раз-таки перемены и преобразили их край с течением времени."
+        },
+        {
+          "frame": 81,
+          "en": "Though, I must admit, I am uncertain about the reason. As I speak of this culture, a mist of confusion clouds my thoughts.",
+          "ru": "Хотя, признаюсь, я не уверен в причине. Когда я говорю об этом народе, мои мысли заволакивает туман смятения."
+        },
+        {
+          "frame": 81,
+          "en": "I struggle to recollect its previous appearance. Vague memories of tunnel-like passages come to mind, although I'm uncertain if that's accurate or if it was something else entirely.",
+          "ru": "Мне трудно вспомнить, как всё выглядело прежде. Смутно припоминаются проходы, похожие на туннели, но верно ли это — я не знаю."
+        },
+        {
+          "frame": 81,
+          "en": "Ah, the cold dwellers, they reside in the deepest and coldest regions of this kingdom. Few dare to venture there as it's known for its treacherous icy terrain.",
+          "ru": "Ах, жители холода. Они обитают в самых глубоких и студёных краях королевства. Немногие отваживаются там бывать, в таких коварных ледяных тропах."
+        },
+        {
+          "frame": 81,
+          "en": "However, there is one occasion that draws visitors to this region, the Vibrant Festival!",
+          "ru": "Однако есть одно событие, ради которого гости посещают этот регион, — Фестиваль Сияния!"
+        },
+        {
+          "frame": 81,
+          "en": "During this festival, the dwellers showcase their vibrant magic by illuminating their mushroom caps, creating a spectacle that lingers in the memory.",
+          "ru": "В этот праздник жители являют свою яркую магию, озаряя свои шляпки, — зрелище, что надолго остаётся в памяти."
+        },
+        {
+          "frame": 81,
+          "en": "Picture dazzling lights bouncing off the crystals found there, it's a unique sight to behold.",
+          "ru": "Представь ослепительные огни, играющие на тамошних кристаллах, — такого больше нигде не увидишь."
+        },
+        {
+          "frame": 81,
+          "en": "The culture of those living in the dark abyss creating such vivid displays of light is truly remarkable.",
+          "ru": "Народ, что живёт в тёмной бездне и творит столь яркие огни, поистине удивителен."
+        },
+        {
+          "frame": 81,
+          "en": "Oh, the spicy ones' cap! They have the power to control heat, and anything that needed to be burned, we would give it to them.",
+          "ru": "О, шляпка жгучих! Они властны над жаром, и всё, что нужно было сжечь, мы обычно отдавали им."
+        },
+        {
+          "frame": 81,
+          "en": "Their region is deemed a temple due to them being a highly religious culture. They worship spirits with peculiar faces, much like the one I have, which I wear merely as a tradition.",
+          "ru": "Их край почитают храмом: они весьма набожны. Они поклоняются духам с диковинными лицами, вроде моего, что я ношу просто по традиции."
+        },
+        {
+          "frame": 81,
+          "en": "However, they are convinced that these spirits truly exist, despite no one ever having seen them.",
+          "ru": "И они убеждены, что духи существуют на самом деле, хоть их никто и не видел."
+        },
+        {
+          "frame": 81,
+          "en": "Their primary focus was on worshipping the flame and engaging in theological debates about the purpose of existence and the significance of combustion.",
+          "ru": "Главным деянием для них было поклонение пламени и богословские споры о смысле бытия и значении горения."
+        },
+        {
+          "frame": 81,
+          "en": "Although my creators found their customs challenging to comprehend, they always held great admiration for their traditions.",
+          "ru": "Хотя моим создателям было трудно понять их обычаи, они всегда восхищались их преданиями."
+        },
+        {
+          "frame": 81,
+          "en": "Your head is adorned with the cap of the knowers, also referred to as the librarians of our world. These mushrooms are renowned for their remarkable knowledge and wisdom.",
+          "ru": "Твою голову венчает шляпка знатоков, которых зовут библиотекарями нашего мира. Эти грибы славятся недюжинными знаниями и мудростью."
+        },
+        {
+          "frame": 81,
+          "en": "They were the custodians of knowledge and their realm is considered to be the center of this world.",
+          "ru": "Они были хранителями знаний, и их край считается средоточием этого мира."
+        },
+        {
+          "frame": 81,
+          "en": "Perhaps you have encountered the Grand Librarian statue, a truly sagacious being whose wisdom was partly gleaned from me.",
+          "ru": "Наверно, ты встречал статую Великого Библиотекаря — воистину проницательное творение, что часть своей мудрости почерпнуло у меня."
+        },
+        {
+          "frame": 81,
+          "en": "Our studies were shared amongst us, broadening our understanding of this world.",
+          "ru": "Мы делились своими изысканиями, и это расширяло наше понимание мира."
+        },
+        {
+          "frame": 81,
+          "en": "The epicenter of knowledge in this world lies in the Color Caverns, which are appropriately named as they represent all the hues of this kingdom.",
+          "ru": "Средоточие знаний этого мира — Цветные пещеры. Имя им дано точно: в них собраны все оттенки королевства."
+        },
+        {
+          "frame": 81,
+          "en": "I must confess, the Lone Fungus cap is not something I'm very familiar with. However, I can share with you what little knowledge I have.",
+          "ru": "Признаюсь, шляпка Одинокого Гриба мне не слишком знакома. Но я поделюсь теми малыми знаниями, что у меня есть."
+        },
+        {
+          "frame": 81,
+          "en": "This mushroom cap is remarkable in that it does not belong to the ecosystem of this world, which makes it somewhat of an outsider.",
+          "ru": "Эта шляпка примечательна тем, что не принадлежит здешней природе, — оттого она здесь воспринимается чужой."
+        },
+        {
+          "frame": 81,
+          "en": "It's my understanding that this cap may have originated from the surface and was brought here by the creators of this kingdom.",
+          "ru": "Насколько я понимаю, эта шляпка, возможно, пришла с поверхности, и её принесли создатели королевства."
+        },
+        {
+          "frame": 81,
+          "en": "You possess a unique power within yourself that enables you to embody the essence of other mushrooms, allowing you to wear their caps and harness their magic.",
+          "ru": "В тебе есть уникальная дивная сила: ты можешь вмещать суть других грибов, что позволяет носить их шляпки и владеть их же магией."
+        },
+        {
+          "frame": 81,
+          "en": "It's truly a magnificent ability, even if the shade of green it bestows upon you is not particularly attractive.",
+          "ru": "Воистину великий дар, хоть оттенок зелени, что он тебе придаёт, не слишком привлекателен."
+        },
+        {
+          "frame": 81,
+          "en": "Your mushroom cap is such an awful shade of green. My creators had a much more delightful green for their mushroom caps!",
+          "ru": "Твоя шляпка такого ужасного зелёного цвета. Эх, а вот у моих создателей зелень была куда приятнее!"
+        },
+        {
+          "frame": 81,
+          "en": "I suppose it's not my place to insult the divine in such a manner. Please accept my apologies, Lone Fungus. I am the Professor, a specialist in Mushroom cap cultures.",
+          "ru": "Полагаю, мне не пристало так оскорблять кого-то божественного. Пожалуйста, прими мои извинения, Одинокий Гриб. Я — Профессор, знаток культур грибных шляпок."
+        },
+        {
+          "frame": 81,
+          "en": "If you show me the cap you're interested in, I can provide you with insight into the culture it used to belong to.",
+          "ru": "Если покажешь шляпку, что тебя интересует, то я расскажу о народе, которому она принадлежала."
+        }
+      ]
+    },
+    "The Watcher": {
+      "name_ru": "Наблюдатель",
+      "lines": [
+        {
+          "frame": 410,
+          "en": "I've been observing you closely, little Fungus. I've been studying your behavior.",
+          "ru": "Я пристально наблюдал за тобой, маленький гриб. Я изучал твоё поведение."
+        },
+        {
+          "frame": 410,
+          "en": "Once, I held significant value as a statue, dutifully serving the gods according to their desires. My loyalty was unwavering, until an ominous darkness engulfed me and I found myself abandoned and forgotten by the very deities I served.",
+          "ru": "Когда-то я был ценной статуей и верно служил богам по их воле. Моя преданность была непоколебима — пока меня не поглотила зловещая тьма и я не оказался брошен теми божеставами, кому служил."
+        },
+        {
+          "frame": 410,
+          "en": "We share a common trait in our willingness to make sacrifices for the survival of our species. I anticipate facing repercussions for the sins I have committed and may be judged as fallen...",
+          "ru": "Нас обоих роднит готовность жертвовать собой ради выживания своего вида. Я предвижу, что меня ждёт расплата за свои грехи и, быть может, буду сочтён падшим..."
+        },
+        {
+          "frame": 410,
+          "en": "I have renounced the existence of the purported gods and do not desire their reappearance. I firmly believe that this world belongs to us, and I have successfully persuaded numerous individuals to believe that it is our rightful domain to govern.",
+          "ru": "Я отрёкся от существования мнимых богов и более не желаю их возвращения. Я твёрдо верю, что этот мир принадлежит нам, и успешно убедил многих, что править здесь — наше законное право."
+        },
+        {
+          "frame": 410,
+          "en": "The revival of mushrooms will lead to increased creation that ultimately ends in destruction and suffering. It would have been better if they never came into existence in the first place...",
+          "ru": "Возрождение грибов породит новое творение, что в итоге обернётся разрушением и страданием. Было бы лучше, если бы они вообще никогда не появлялись на свет..."
+        },
+        {
+          "frame": 410,
+          "en": "You have yet to witness the darkness that I have experienced and endured. Can't you see that we are the new gods?",
+          "ru": "Ты ещё не видел тьмы, что я познал и выстрадал. Неужели ты не понимаешь, что новые боги — это мы?"
+        },
+        {
+          "frame": 410,
+          "en": "This is the natural order of evolution for your species, and we are the rightful heirs to our parents power.",
+          "ru": "Таков естественный ход развития твоего вида, а мы — законные наследники силы своих создателей."
+        },
+        {
+          "frame": 410,
+          "en": "Bringing back the dead gods is regressive, I am the new god that this world has been longing for.",
+          "ru": "Возвращать мёртвых богов — это шаг назад. Я тот новый бог, которого так ждал этот мир."
+        },
+        {
+          "frame": 410,
+          "en": "To sacrifice something so innocent for the sake of creation... because of this, I will bring forth darkness.",
+          "ru": "Принести в жертву столь невинное ради созидания... из-за этого я призову тьму."
+        },
+        {
+          "frame": 412,
+          "en": "You are a clueless little being, arriving here far too early. My suspicions have been confirmed after all this time...",
+          "ru": "Ах ты бестолковое мелкое существо, пришедшее сюда слишком рано. Мои подозрения наконец-то подтвердились..."
+        },
+        {
+          "frame": 412,
+          "en": "I'm afraid it's none of your concern. You seem rather clueless about what's been happening, or perhaps you're more astute than you let on. In that case, there must be a touch of malevolence lurking inside you.",
+          "ru": "Боюсь, это тебя не касается. Похоже, ты совсем не в курсе происходящего — или же прозорливее, чем кажешься. В таком случае, в тебе наверняка таится толика злобы."
+        },
+        {
+          "frame": 412,
+          "en": "Perhaps I should allow you to accomplish what you came here for. At least then, those who created me will be lost forever...",
+          "ru": "Пожалуй, я позволю тебе совершить то, зачем ты пришёл. И тогда создатели мои исчезнут навсегда..."
+        },
+        {
+          "frame": 412,
+          "en": "I refuse to waste my time conversing with you about it. None of you will be spared. As the new deity of this realm, my desires will become the new reality.",
+          "ru": "Я не стану тратить время на беседы с тобой. Никто из вас не заслуживает пощады. И как новое божество этого края, я воплощу свои желания в новую явь."
+        }
+      ]
+    },
+    "Tusk Warrior": {
+      "name_ru": "Клыкастый Воин",
+      "lines": []
+    },
+    "Warrior Statue": {
+      "name_ru": "Статуя воина",
+      "lines": [
+        {
+          "frame": 116,
+          "en": "Who disturbs my peaceful slumber?!",
+          "ru": "Кто нарушил мой мирный сон?!"
+        },
+        {
+          "frame": 116,
+          "en": "A mushroom returning?! I was informed of one of your kind's return. This signals the impending apocalypse, unless I take action immediately.",
+          "ru": "Гриб вернулся?! Меня предупреждали о возвращении одного из вас. Это знак близкого конца света, если я не вмешаюсь немедля."
+        },
+        {
+          "frame": 116,
+          "en": "I will eradicate this pestilence from this world once and for all!",
+          "ru": "Я истреблю эту заразу раз и навсегда!"
+        }
+      ]
+    }
+  },
+  "plaques": {
+    "name_ru": "Таблички и надгробия",
+    "lines": [
+      {
+        "en": "A clear head goes a long way, after all.",
+        "ru": "Ясная голова, в конце концов, помогает."
+      },
+      {
+        "en": "Adventurer, seek our treasure's meaning at your own peril.",
+        "ru": "Путник, разгадай смысл клада на свой страх и риск."
+      },
+      {
+        "en": "Being here for a long time, I can say: some things never change... unlike me! I will rise again, will you?",
+        "ru": "Бывая здесь давно, скажу: кое-что не меняется... в отличие от меня! Я ещё восстану, а ты?"
+      },
+      {
+        "en": "Beware the past's illusionary grasp as reliving it can create new and frightening realities.",
+        "ru": "Берегись иллюзорной хватки прошлого: её переживание может создать новые страшные реальности."
+      },
+      {
+        "en": "Beware the savory allure of poison.",
+        "ru": "Остерегайся соблазнительной приманки яда."
+      },
+      {
+        "en": "Guardian of the crimson moon's Champignon Saugignon.",
+        "ru": "Страж багровой луны, Шампиньон Совиньон."
+      },
+      {
+        "en": "Here lies the passage to the surface, secured by the Hyperbolic Host to prevent harm.",
+        "ru": "Здесь находится проход на поверхность, оберегаемый Гиперболическим Хостом ради предотвращения бед."
+      },
+      {
+        "en": "I once got bit by a mosquito and it left this big round hole in my head. Now I run at all times so that they never get the chance to do that again. As you can very clearly see, it isn't working. Who knew mosquitos liked cheese anyways...?",
+        "ru": "Однажды меня укусил комар и оставил в моей голове большую дыру. Теперь я бегаю не переставая, чтобы он не повторил это. Как видишь, не помогает. Кто ж знал, что комары любят сыр...?"
+      },
+      {
+        "en": "Keep looking up. That's the secret of life... and then a heart above them?",
+        "ru": "Смотри вверх. В этом секрет жизни... а над ними что, сердечко?"
+      },
+      {
+        "en": "Let none pass beyond the threshold without their permission, for the future of the world hangs in the balance.",
+        "ru": "Не пропускай никого за порог без его дозволения, ибо судьба мира висит на волоске."
+      },
+      {
+        "en": "May smob be forever immortalized on this unrelated statue's plaque.",
+        "ru": "Пусть смоб навеки останется на этой чужой табличке."
+      },
+      {
+        "en": "One of the Ten Sacred Mushroom Commandments for Ensuring Safety and Prosperity:",
+        "ru": "Одна из десяти священных заповедей грибов о безопасности и благоденствии:"
+      },
+      {
+        "en": "Preacher of the Holey Faith.",
+        "ru": "Проповедник Дырявой Веры."
+      },
+      {
+        "en": "Respect nature, for it is all around us. A delicate balance of give and take; for what else can you rely on than the fruits of your labor?",
+        "ru": "Уважай природу — она вокруг нас. Хрупкий баланс даяния и отдачи; на что ещё опереться, как не на плоды трудов?"
+      },
+      {
+        "en": "Strength is not a reflection of physical prowess, it is to pick yourself up and keep trying.",
+        "ru": "Сила — не в телесной мощи, а в умении встать и продолжать."
+      },
+      {
+        "en": "The fragments, once reunited by the solitary seeker, shall unleash a force not of this realm.",
+        "ru": "Когда осколки вновь соединит одинокий искатель, они выпустят силу не из этого мира."
+      },
+      {
+        "en": "The path ahead is shrouded in mystery. Proceed with caution, adventurous souls who choose to venture forth, for there may be no way back.",
+        "ru": "Путь впереди окутан тайной. Ступайте с осторожностью, смелые души, — назад дороги может не быть."
+      },
+      {
+        "en": "Thou shall construct and maintain what is within your power, as the act of repairing this world leads to a state of prosperity.",
+        "ru": "Строй и храни то, что в твоих силах: починка этого мира ведёт к благоденствию."
+      },
+      {
+        "en": "Thou shalt always seek to understand the interconnectedness of all things in the natural world, and work to live in harmony with it.",
+        "ru": "Всегда стремись постичь взаимосвязь всего в природе и жить с ней в согласии."
+      },
+      {
+        "en": "Thou shalt keep the secrets of the mushroom kingdom safe and guarded. For these secrets protect us.",
+        "ru": "Храни тайны грибного королевства в сохранности и под защитой, ибо эти тайны оберегают нас."
+      },
+      {
+        "en": "Thou shalt not harm thy fellow fungi. In everything, do to others what you would have them do to you.",
+        "ru": "Не вреди собратьям-грибам. Поступай с другими так, как хочешь, чтобы поступали с тобой."
+      },
+      {
+        "en": "Thou shalt not steal. Ownership is as limited as this world, so let us cherish our possessions while we can possess them.",
+        "ru": "Не кради. Владение так же скоротечно, как этот мир, — цени то, чем владеешь, пока можешь."
+      },
+      {
+        "en": "Thou shalt not use magic for evil or selfish purposes. Magic was given to us as a means to enhance the world's prosperity.",
+        "ru": "Не обращай магию во зло или на корысть. Магия дана нам, чтобы приумножать благо мира."
+      },
+      {
+        "en": "Thou shalt respect and protect the natural world of the mushroom kingdom, for it sustains us all.",
+        "ru": "Чти и оберегай природу грибного королевства, ибо она поддерживает всех нас."
+      },
+      {
+        "en": "Though your journey may seem urgent, do not forget to take a break from your adventure every so often!",
+        "ru": "Пусть путь твой кажется срочным — не забывай иногда передохнуть от приключений!"
+      },
+      {
+        "en": "To the wanderer of the future, the Lone Fungus:",
+        "ru": "Страннику будущего, Одинокому Грибу:"
+      }
+    ]
+  },
+  "other": {
+    "name_ru": "Прочие надписи",
+    "lines": [
+      {
+        "en": "' to hear more",
+        "ru": "' — узнать больше"
+      }
+    ]
+  }
+}
